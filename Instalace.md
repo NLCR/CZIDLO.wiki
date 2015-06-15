@@ -8,7 +8,7 @@ Systém potřebuje ke svému provozu middleware, jehož instalace není předmě
   * Apache HTTP Server či jiný webový server. Není úplně nutné tutu komponentu použít a je možné systém provozovat bez ní, má to ale spoustu nevýhod.
 
 # Instalační soubory #
-V sekci [Downloads](API.md) najdete vždy aktuální instalační balík **installation-verze.zip**. Ten by měl obsahovat zejména tyto soubory:
+V sekci [releases](https://github.com/NLCR/CZIDLO/releases) najdete vždy aktuální instalační balík **installation-verze.zip**. Ten by měl obsahovat zejména následující soubory:
   * **README.TXT** - návod k instalaci podobný tomuto dokumentu
   * **web.war** - aplikace pro uživatelské webové rozhraní
   * **api.war** - aplikace pro aplikační rozhraní pro rezolvování a přístup dalších systémů. API je popsáno [zde](API.md).
@@ -69,7 +69,7 @@ Každou z aplikací je možné (nutné) do určité míry konfigurovat. Konfigur
 ### Aplikace api ###
 Konfiguraci lze nalézt v souboru $TOMCAT\_HOME/webapps/api/WEB-INF/classes/api.properties.
 
-```
+```bash
 #if this is set to true the application will not allow imports and other data updates
 resolver.readOnly=false
     
@@ -93,7 +93,7 @@ api.reservation.maxSize=100
 
 ### Aplikace web ###
 Konfiguraci lze nalézt v souboru $TOMCAT\_HOME/webapps/web/WEB-INF/classes/web.properties.
-```
+```bash
 #if this is set to true the application will not allow imports and other data updates
 resolver.readOnly=false
 
@@ -104,7 +104,7 @@ resolver.develMode=false
 
 ### Aplikace OaiPmhProvider ###
 Konfiguraci lze nalézt v souboru $TOMCAT\_HOME/webapps/OaiPmhProvider/WEB-INF/classes/provider.properties.
-```
+```bash
 #two-letter language code in URN:NBN schema according to ISO 3166, e. g. "cz"
 resolver.languageCode=cz
 
@@ -167,7 +167,7 @@ Je také vhodné realizovat různá přesměrování, čehož v samotném Tomcat
 
 # Lokace aplikací #
 Bez jakéhokoliv přesměrování a pouze s aplikačním serverem jsou aplikaci dostupné na těchto url (až na doménu):
-  * http://myresolverdomain.cz:8080/web - webové rozhraní pro lidské klienty
+  * http://myresolverdomain.cz:8080/web - primární webové rozhraní vyhledávání, administraci apod.
   * http://myresolverdomain.cz:8080/api - API pro strojový přístup a také rezolvování
   * http://myresolverdomain.cz:8080/OaiPmhProvider - OAI-PMH provider s jednoduchým webovým rozhraním
 
