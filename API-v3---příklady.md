@@ -13,8 +13,7 @@ Zde jsou uvedeny příklady použití některých operací API v3 s ukázkami vs
 GET http://resolver.nkp.cz/api/v3/registrars
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <registrars>
         <registrar code="boa001" id="8">
@@ -50,8 +49,7 @@ GET http://resolver.nkp.cz/api/v3/registrars
 GET http://resolver.nkp.cz/api/v3/registrars/boa001
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <registrar code="boa001" id="16">
         <name>Moravská zemská knihovna - stará digitalizace</name>
@@ -96,8 +94,7 @@ GET http://resolver.nkp.cz/api/v3/registrars/boa001
 POST http://resolver.nkp.cz/api/v3/registrars/boa001/urnNbnReservations?size=5
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbnReservation>
         <urnNbn>urn:nbn:cz:boa001-000006</urnNbn>
@@ -117,8 +114,7 @@ POST http://resolver.nkp.cz/api/v3/registrars/boa001/urnNbnReservations?size=5
 GET http://resolver.nkp.cz/api/v3/registrars/boa001/urnNbnReservations
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbnReservations>
         <maxReservationSize>100</maxReservationSize>
@@ -146,60 +142,58 @@ CZIDLO přiřadí volné (nerezervované) URN:NBN.
 POST http://resolver.nkp.cz/api/v3/registrars/boa001/digitalDocuments
 ```
 V těle http dotazu se nachází tento obsah:
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<r:import xmlns:r="http://resolver.nkp.cz/v3/">
-    <r:monograph>
-        <r:titleInfo>
-            <r:title>Babička</r:title>
-            <r:subTitle>Obrazy z venkovského života</r:subTitle>
-        </r:titleInfo>
-        <r:ccnb>cnb002251177</r:ccnb>
-        <r:isbn>8090119964</r:isbn>
-        <r:otherId>DOI:TODO</r:otherId>
-        <r:documentType>kniha</r:documentType>
-        <r:digitalBorn>false</r:digitalBorn>
-        <r:primaryOriginator type="AUTHOR">Božena Němcová</r:primaryOriginator>
-        <r:otherOriginator>Adolf Kašpar</r:otherOriginator>
-        <r:publication>
-            <r:publisher>Československý spisovatel</r:publisher>
-            <r:place>V Praze</r:place>
-            <r:year>2011</r:year>
-        </r:publication>
-    </r:monograph>
-    <r:digitalDocument>
-        <r:archiverId>3</r:archiverId>
-        <r:registrarScopeIdentifiers>
-            <r:id type="OAI_harvester">1234</r:id>
-            <r:id type="signatura">PK-0123.999</r:id>
-            <r:id type="K4_pid">uuid:38bfc69d-1d10-4822-b7a4-c7531bb4aedg</r:id>
-        </r:registrarScopeIdentifiers>
-        <r:financed>norské fondy</r:financed>
-        <r:contractNumber>123</r:contractNumber>
-        <r:technicalMetadata>
-            <r:format version="1.0">jpeg</r:format>
-            <r:extent>245 x jpeg2000;245 x mods-alto;1 x mods</r:extent>
-            <r:resolution>
-                <r:horizontal>1280</r:horizontal>
-                <r:vertical>1024</r:vertical>
-            </r:resolution>
-            <r:compression ratio="0.3">LZW</r:compression>
-            <r:color>
-                <r:model>RGB</r:model>
-                <r:depth>24</r:depth>
-            </r:color>
-            <r:iccProfile>some ICC profile</r:iccProfile>
-            <r:pictureSize>
-                <r:width>600</r:width>
-                <r:height>1000</r:height>
-            </r:pictureSize>
-        </r:technicalMetadata>
-    </r:digitalDocument>
-</r:import>
+```xml
+<import xmlns:r="http://resolver.nkp.cz/v3/">
+    <monograph>
+        <titleInfo>
+            <title>Babička</title>
+            <subTitle>Obrazy z venkovského života</subTitle>
+        </titleInfo>
+        <ccnb>cnb002251177</ccnb>
+        <isbn>8090119964</isbn>
+        <otherId>DOI:TODO</otherId>
+        <documentType>kniha</documentType>
+        <digitalBorn>false</digitalBorn>
+        <primaryOriginator type="AUTHOR">Božena Němcová</primaryOriginator>
+        <otherOriginator>Adolf Kašpar</otherOriginator>
+        <publication>
+            <publisher>Československý spisovatel</publisher>
+            <place>V Praze</place>
+            <year>2011</year>
+        </publication>
+    </monograph>
+    <digitalDocument>
+        <archiverId>3</archiverId>
+        <registrarScopeIdentifiers>
+            <id type="OAI_harvester">1234</id>
+            <id type="signatura">PK-0123.999</id>
+            <id type="K4_pid">uuid:38bfc69d-1d10-4822-b7a4-c7531bb4aedg</id>
+        </registrarScopeIdentifiers>
+        <financed>norské fondy</financed>
+        <contractNumber>123</contractNumber>
+        <technicalMetadata>
+            <format version="1.0">jpeg</format>
+            <extent>245 x jpeg2000;245 x mods-alto;1 x mods</extent>
+            <resolution>
+                <horizontal>1280</horizontal>
+                <vertical>1024</vertical>
+            </resolution>
+            <compression ratio="0.3">LZW</compression>
+            <color>
+                <model>RGB</model>
+                <depth>24</depth>
+            </color>
+            <iccProfile>some ICC profile</iccProfile>
+            <pictureSize>
+                <width>600</width>
+                <height>1000</height>
+            </pictureSize>
+        </technicalMetadata>
+    </digitalDocument>
+</import>
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
         <status>ACTIVE</status>
@@ -222,65 +216,63 @@ URN:NBN bylo dříve rezervováno, nyní je spojeno s digitálním dokumentem a 
 POST http://resolver.nkp.cz/api/v3/registrars/boa001/digitalDocuments
 ```
 V těle http dotazu se nachází tento obsah:
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<r:import xmlns:r="http://resolver.nkp.cz/v3/">
-    <r:monograph>
-        <r:titleInfo>
-            <r:title>Babička</r:title>
-            <r:subTitle>Obrazy z venkovského života</r:subTitle>
-        </r:titleInfo>
-        <r:ccnb>cnb002251177</r:ccnb>
-        <r:isbn>8090119964</r:isbn>
-        <r:otherId>DOI:TODO</r:otherId>
-        <r:documentType>kniha</r:documentType>
-        <r:digitalBorn>false</r:digitalBorn>
-        <r:primaryOriginator type="AUTHOR">Božena Němcová</r:primaryOriginator>
-        <r:otherOriginator>Adolf Kašpar</r:otherOriginator>
-        <r:publication>
-            <r:publisher>Československý spisovatel</r:publisher>
-            <r:place>V Praze</r:place>
-            <r:year>2011</r:year>
-        </r:publication>
-    </r:monograph>
-    <r:digitalDocument>
-        <r:archiverId>3</r:archiverId>
-        <r:urnNbn>
-            <r:value>urn:nbn:cz:boa001-00003b</r:value>
-            <r:predecessor value="urn:nbn:cz:boa001-000030" note="spojeno v jeden dokument"/>
-            <r:predecessor value="urn:nbn:cz:boa001-00003a" note="spojeno v jeden dokument"/>
-        </r:urnNbn>
-        <r:registrarScopeIdentifiers>
-            <r:id type="OAI_harvester">3234</r:id>
-            <r:id type="signatura">PK-0123.666</r:id>
-            <r:id type="K4_pid">uuid:38bfc69d-1e10-4822-b7a4-c7531bb4aedg</r:id>
-        </r:registrarScopeIdentifiers>
-        <r:financed>norské fondy</r:financed>
-        <r:contractNumber>123</r:contractNumber>
-        <r:technicalMetadata>
-            <r:format version="1.0">jpeg</r:format>
-            <r:extent>245 x jpeg2000;245 x mods-alto;1 x mods</r:extent>
-            <r:resolution>
-                <r:horizontal>1280</r:horizontal>
-                <r:vertical>1024</r:vertical>
-            </r:resolution>
-            <r:compression ratio="0.3">LZW</r:compression>
-            <r:color>
-                <r:model>RGB</r:model>
-                <r:depth>24</r:depth>
-            </r:color>
-            <r:iccProfile>some ICC profile</r:iccProfile>
-            <r:pictureSize>
-                <r:width>600</r:width>
-                <r:height>1000</r:height>
-            </r:pictureSize>
-        </r:technicalMetadata>
-    </r:digitalDocument>
-</r:import>
+```xml
+<import xmlns:r="http://resolver.nkp.cz/v3/">
+    <monograph>
+        <titleInfo>
+            <title>Babička</title>
+            <subTitle>Obrazy z venkovského života</subTitle>
+        </titleInfo>
+        <ccnb>cnb002251177</ccnb>
+        <isbn>8090119964</isbn>
+        <otherId>DOI:TODO</otherId>
+        <documentType>kniha</documentType>
+        <digitalBorn>false</digitalBorn>
+        <primaryOriginator type="AUTHOR">Božena Němcová</primaryOriginator>
+        <otherOriginator>Adolf Kašpar</otherOriginator>
+        <publication>
+            <publisher>Československý spisovatel</publisher>
+            <place>V Praze</place>
+            <year>2011</year>
+        </publication>
+    </monograph>
+    <digitalDocument>
+        <archiverId>3</archiverId>
+        <urnNbn>
+            <value>urn:nbn:cz:boa001-00003b</value>
+            <predecessor value="urn:nbn:cz:boa001-000030" note="spojeno v jeden dokument"/>
+            <predecessor value="urn:nbn:cz:boa001-00003a" note="spojeno v jeden dokument"/>
+        </urnNbn>
+        <registrarScopeIdentifiers>
+            <id type="OAI_harvester">3234</id>
+            <id type="signatura">PK-0123.666</id>
+            <id type="K4_pid">uuid:38bfc69d-1e10-4822-b7a4-c7531bb4aedg</id>
+        </registrarScopeIdentifiers>
+        <financed>norské fondy</financed>
+        <contractNumber>123</contractNumber>
+        <technicalMetadata>
+            <format version="1.0">jpeg</format>
+            <extent>245 x jpeg2000;245 x mods-alto;1 x mods</extent>
+            <resolution>
+                <horizontal>1280</horizontal>
+                <vertical>1024</vertical>
+            </resolution>
+            <compression ratio="0.3">LZW</compression>
+            <color>
+                <model>RGB</model>
+                <depth>24</depth>
+            </color>
+            <iccProfile>some ICC profile</iccProfile>
+            <pictureSize>
+                <width>600</width>
+                <height>1000</height>
+            </pictureSize>
+        </technicalMetadata>
+    </digitalDocument>
+</import>
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
         <status>ACTIVE</status>
@@ -308,8 +300,7 @@ POST http://resolver.nkp.cz/api/v3/registrars/boa001/digitalDocuments
 ```
 Tělo dotazu vypadá stejně, jako u módu BY\_RESERVATION
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
         <status>ACTIVE</status>
@@ -339,18 +330,18 @@ Pokud je digitální dokument v roli předchůdce jednoho nebo více digitální
 Vztah _předchůdce-následník_ má kardinalitu M:N, předchůdce tedy může mít jednoho a více následníků a následník může mít jednoho nebo více předchůdců. Definice této vazby je součástí operace _registrace DD_ a je realizována záznamem v metadatech nově registrovaného digitálního dokumentu. U všech příkladů se vyskytuje element urnNbn/value, jedná se tedy o mód _BY\_REGISTRAR_ nebo _BY\_RESERVATION_.
 ### Spojení dvou digitálních dokumentů v jeden ###
 ```
-<r:import xmlns:r="http://resolver.nkp.cz/v3/">
+<import xmlns:r="http://resolver.nkp.cz/v3/">
     ...
-    <r:digitalDocument>
+    <digitalDocument>
        ...
-        <r:urnNbn>
-            <r:value>urn:nbn:cz:boa001-00003b</r:value>
-            <r:predecessor value="urn:nbn:cz:boa001-000030" note="spojení dvou DD v jeden"/>
-            <r:predecessor value="urn:nbn:cz:boa001-00003a" note="spojení dvou DD v jeden"/>
-        </r:urnNbn>
+        <urnNbn>
+            <value>urn:nbn:cz:boa001-00003b</value>
+            <predecessor value="urn:nbn:cz:boa001-000030" note="spojení dvou DD v jeden"/>
+            <predecessor value="urn:nbn:cz:boa001-00003a" note="spojení dvou DD v jeden"/>
+        </urnNbn>
         ...
-    </r:digitalDocument>
-</r:import>
+    </digitalDocument>
+</import>
 ```
 Vzniknou dvě vazby _předchůdce-následník_:
   * urn:nbn:cz:boa001-000030 -> urn:nbn:cz:boa001-00003b
@@ -358,47 +349,47 @@ Vzniknou dvě vazby _předchůdce-následník_:
 Oba předchůdci (_urn:nbn:cz:boa001-000030_, _urn:nbn:cz:boa001-00003a_) jsou deaktivováni, pokud již deaktivováni nebyli. Deaktivované URN:NBN při rezolvování klientův webový prohlížeč nikdy nepřesměruje do digitální knihovny, ale vždy zobrazí záznam v CZIDLO, jehož součástí jsou URN:NBN následníků.
 ### Nahrazení digitálního dokumentu (např. změna v metadatech) ###
 ```
-<r:import xmlns:r="http://resolver.nkp.cz/v3/">
+<import xmlns:r="http://resolver.nkp.cz/v3/">
     ...
-    <r:digitalDocument>
+    <digitalDocument>
        ...
-        <r:urnNbn>
-            <r:value>urn:nbn:cz:boa001-00003b</r:value>
-            <r:predecessor value="urn:nbn:cz:boa001-00003a" note="zásadní chyby v metadatech"/>
-        </r:urnNbn>
+        <urnNbn>
+            <value>urn:nbn:cz:boa001-00003b</value>
+            <predecessor value="urn:nbn:cz:boa001-00003a" note="zásadní chyby v metadatech"/>
+        </urnNbn>
         ...
-    </r:digitalDocument>
-</r:import>
+    </digitalDocument>
+</import>
 ```
 Vznikne jedna vazba _předchůdce-následník_, konkrétně urn:nbn:cz:boa001-000030 -> urn:nbn:cz:boa001-00003b, digitální dokument _urn:nbn:cz:boa001-000030_ je deaktivován.
 ### Rozdělení digitálního dokumentu ve dva ###
 První DD:
 ```
-<r:import xmlns:r="http://resolver.nkp.cz/v3/">
+<import xmlns:r="http://resolver.nkp.cz/v3/">
     ...
-    <r:digitalDocument>
+    <digitalDocument>
        ...
-        <r:urnNbn>
-            <r:value>urn:nbn:cz:boa001-00003b</r:value>
-            <r:predecessor value="urn:nbn:cz:boa001-00003a" note="rozdělení DD na dva"/>
-        </r:urnNbn>
+        <urnNbn>
+            <value>urn:nbn:cz:boa001-00003b</value>
+            <predecessor value="urn:nbn:cz:boa001-00003a" note="rozdělení DD na dva"/>
+        </urnNbn>
         ...
-    </r:digitalDocument>
-</r:import>
+    </digitalDocument>
+</import>
 ```
 Druhý DD:
 ```
-<r:import xmlns:r="http://resolver.nkp.cz/v3/">
+<import xmlns:r="http://resolver.nkp.cz/v3/">
     ...
-    <r:digitalDocument>
+    <digitalDocument>
        ...
-        <r:urnNbn>
-            <r:value>urn:nbn:cz:boa001-00003c</r:value>
-            <r:predecessor value="urn:nbn:cz:boa001-00003a" note="rozdělení DD na dva"/>
-        </r:urnNbn>
+        <urnNbn>
+            <value>urn:nbn:cz:boa001-00003c</value>
+            <predecessor value="urn:nbn:cz:boa001-00003a" note="rozdělení DD na dva"/>
+        </urnNbn>
         ...
-    </r:digitalDocument>
-</r:import>
+    </digitalDocument>
+</import>
 ```
 
 Vzniknou dvě vazby _předchůdce-následník_:
@@ -409,16 +400,16 @@ Digitální dokument _urn:nbn:cz:boa001-00003a_ je deaktivován.
 ### Módy registrace ###
 Předchůdce je možné definovat při kterémkoliv módu registrace. V předchozích příkladech byl zřejmě použit mód registrace _BY\_REGISTRAR_ nebo _BY\_RESERVATION_, protože byl vyplněn element urnNbn/value. Pro mód _BY\_RESOLVER_ je možné vynechat celý element urnNbn, pokud je ale potřeba definovat předchůdce, je nutné urnNbn vyplnit, pouze s chybějícím elementem value, tedy např. takto:
 ```
-<r:import xmlns:r="http://resolver.nkp.cz/v3/">
+<import xmlns:r="http://resolver.nkp.cz/v3/">
     ...
-    <r:digitalDocument>
+    <digitalDocument>
        ...
-        <r:urnNbn>
-            <r:predecessor value="urn:nbn:cz:boa001-00003a" note="rozdělení DD na dva"/>
-        </r:urnNbn>
+        <urnNbn>
+            <predecessor value="urn:nbn:cz:boa001-00003a" note="rozdělení DD na dva"/>
+        </urnNbn>
         ...
-    </r:digitalDocument>
-</r:import>
+    </digitalDocument>
+</import>
 ```
 Vazba _předchůdce-následník_ se vytvoří mezi _urn:nbn:cz:boa001-00003a_ a právě registrovaným DD, jehož URN:NBN je vráceno v odpovědi této operace. Digitální dokument _urn:nbn:cz:boa001-00003a_ je deaktivován.
 
@@ -430,8 +421,7 @@ Vazba _předchůdce-následník_ se vytvoří mezi _urn:nbn:cz:boa001-00003a_ a 
 GET http://resolver.nkp.cz/api/v3/registrars/boa001/digitalDocuments
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <digitalDocuments count="62" />
 </response>
@@ -450,7 +440,7 @@ GET http://resolver.nkp.cz/api/v3/resolver/urn:nbn:cz:boa001-000005/registrarSco
 ```
 #### Response ####
 Odpověď obsahuje hodnoty všech identifikátorů dokumentu.
-```
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
      <registrarScopeIdentifiers>
           <id type="uuid">0c6f5a60-db01-11e1-b015-00505682629d</id>
@@ -467,7 +457,7 @@ Odpověď obsahuje hodnoty všech identifikátorů dokumentu.
 GET http://resolver.nkp.cz/api/v3/resolver/urn:nbn:cz:boa001-000005/registrarScopeIdentifiers/uuid
 ```
 #### Response ####
-```
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <id type="uuid">0c6f5a60-db01-11e1-b015-00505682629d</id>
 </response>
@@ -484,15 +474,13 @@ Tělo dotazu pak obsahuje novou hodnotu identifikátoru, zde:
 1234
 #### Response ####
 ##### Pokud digitální dokument identifikátor tohoto typu zatím neměl (vložení) #####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <id type="TEST2">1234</id>
 </response>
 ```
 ##### Pokud identifikátor existoval, je jeho hodnota změněna (aktualizace) #####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <id type="TEST2" previousValue="12345">1234</id>
 </response>
@@ -503,7 +491,7 @@ Tělo dotazu pak obsahuje novou hodnotu identifikátoru, zde:
 ### Odstranění jednoho identifikátoru ###
 #### Původní stav ####
 Seznam registrar-scope identifikátorů dokumentu vypadá takto:
-```
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
    <registrarScopeIdentifiers>
      <id type="uuid">0c6f5a60-db01-11e1-b015-00505682629d</id>
@@ -518,15 +506,14 @@ DELETE http://resolver.nkp.cz/api/v3/resolver/urn:nbn:cz:boa001-000005/registrar
 ```
 #### Response ####
 V odpovědi je zaslána hodnota identifikátoru, který byl odebrán.
-```
-<?xml version="1.0" encoding="UTF-8"??>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <id type="uuid">0c6f5a60-db01-11e1-b015-00505682629d</id>
 </response>
 ```
 #### Výsledek ####
 Registrar-scope identifikátor typu **uuid** byl odstraněn, seznam identifikátorů vypadá následovně:
-```
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
    <registrarScopeIdentifiers>
      <id type="sysno">MZK01:000721328</id>
@@ -539,7 +526,7 @@ Registrar-scope identifikátor typu **uuid** byl odstraněn, seznam identifikát
 ### Odstranění všech identifikátorů dokumentu ###
 #### Původní stav ####
 Seznam registrar-scope identifikátorů dokumentu vypadá takto:
-```
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
    <registrarScopeIdentifiers>
      <id type="uuid">0c6f5a60-db01-11e1-b015-00505682629d</id>
@@ -554,8 +541,7 @@ DELETE http://resolver.nkp.cz/api/v3/resolver/urn:nbn:cz:boa001-000005/registrar
 ```
 #### Response ####
 V odpovědi je zaslána hodnota všech odstraněných identifikátorů.
-```
-<?xml version="1.0" encoding="UTF-8"??>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <registrarScopeIdentifiers>
         <id type="sysno">MZK01:000721328</id>
@@ -565,7 +551,7 @@ V odpovědi je zaslána hodnota všech odstraněných identifikátorů.
 ```
 #### Výsledek ####
 Všechny registrar-scope identifikátory dokumentu byly odstraněny, jejich prázdný záznam vypadá takto:
-```
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
    <registrarScopeIdentifiers/>
 </response>
@@ -579,8 +565,7 @@ Všechny registrar-scope identifikátory dokumentu byly odstraněny, jejich prá
 GET http://resolver.nkp.cz/api/v3/registrars/boa001/digitalDocuments/id/K4_pid/uuid:38bfc69d-1d10-4822-b7a4-c7531bb4aedk
 ```
 #### Response ####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <digitalDocument id="11">
         <urnNbn>
@@ -678,8 +663,7 @@ GET http://resolver.nkp.cz/api/v3/registrars/boa001/digitalDocuments/id/K4_pid/u
 POST http://resolver.nkp.cz/api/v3/resolver/urn:nbn:cz:boa001-000001/digitalInstances
 ```
 Tělo dotazu pak obsahuje:
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <digitalInstance xmlns="http://resolver.nkp.cz/v3/">
     <url>http://kramerius3.mzk.cz/kramerius/handle/BOA001/935239</url>
     <digitalLibraryId>4</digitalLibraryId>
@@ -688,8 +672,7 @@ Tělo dotazu pak obsahuje:
 </digitalInstance>
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <digitalInstance id="52" active="true">
         <url>http://kramerius3.mzk.cz/kramerius/handle/BOA001/935239</url>
@@ -709,8 +692,7 @@ Tělo dotazu pak obsahuje:
 GET http://resolver.nkp.cz/api/v3/resolver/urn:nbn:cz:boa001-000001/digitalInstances
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <digitalInstances count="3">
         <digitalInstance id="33" active="true">
@@ -746,8 +728,7 @@ GET http://resolver.nkp.cz/api/v3/urnnbn/urn:nbn:cz:boa001-000056
 ```
 ### Response ###
 #### aktivní URN:NBN ####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
 xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
@@ -763,8 +744,7 @@ xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nk
 </response>
 ```
 #### aktivní URN:NBN, dříve rezervované ####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
 xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
@@ -781,8 +761,7 @@ xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nk
 </response>
 ```
 #### rezervované URN:NBN ####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
 xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
@@ -796,8 +775,7 @@ xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nk
 </response>
 ```
 #### deaktivované URN:NBN ####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
         <status>DEACTIVATED</status>
@@ -814,8 +792,7 @@ xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nk
 </response>
 ```
 #### deaktivované URN:NBN, původně rezervováno ####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
         <status>DEACTIVATED</status>
@@ -833,8 +810,7 @@ xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nk
 </response>
 ```
 #### volné URN:NBN ####
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <urnNbn>
         <status>FREE</status>
@@ -855,8 +831,7 @@ xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nk
 GET http://resolver.nkp.cz/api/v3/digitalInstances
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <digitalInstances count="53" />
 </response>
@@ -870,8 +845,7 @@ GET http://resolver.nkp.cz/api/v3/digitalInstances
 GET http://resolver.nkp.cz/api/v3/digitalInstances/id/26
 ```
 ### Response ###
-```
-<?xml version="1.0" encoding="UTF-8"?>
+```xml
 <response xmlns="http://resolver.nkp.cz/v3/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema-instance http://resolver.nkp.cz/api/v3/response.xsd">
     <digitalInstance id="26" active="true">
         <url>http://kramerius3.mzk.cz/kramerius/handle/BOA001/935239</url>
