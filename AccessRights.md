@@ -5,7 +5,7 @@ Systém realizuje správu uživatelských účtů. Tyto účty je možné použ�
 
 Existují zde dvě uživatelské role - administrátor a správce registrátora. Každý uživatel může zastávat některou, obě, nebo žádnou z těchto rolí. Uživatel je administrátorem, pokud je takto nastaven patřičný příznak jeho účtu. Uživatel je správcem registrátora, pokud má přiřazeno právo ke správě tohoto registrátora.
 
-> ## Administrátor ##
+## Administrátor ##
 Administrátor spravuje systém jako takový. Administrátorských účtů může být více. Administrátorovi je umožněno vykonávat tyto operace:
   * vytvářet, mazat a měnit uživatelské účty. Zpětně není možné upravovat přihlašovací jméno ani heslo uživatele. Změnit lze email a to, zda je uživatel administrátorem.
   * přidávat a odebírat kterémukoliv uživateli práva správy jednotlivých registrátorů
@@ -15,7 +15,7 @@ Administrátor spravuje systém jako takový. Administrátorských účtů můž
   * přidávat, upravovat a odstraňovat digitální knihovny všech registrátorů. Digitální knihovnu není možné odstranit, pokud tato zpřístupňuje alespoň jednu digitální instanci některého digitálního dokumentu.
   * přidávat, upravovat a odstraňovat katalogy všech registrátorů.
 
-> ## Správce registrátora ##
+## Správce registrátora ##
 Správce registrátora jedná jménem (spravuje) registrátora. Jednoho registrátora může spravovat více uživatelů. Jeden uživatel může na druhou stranu spravovat více registrátorů. To je použitelné například v situaci, kdy má organizace jednoho pracovníka, který řeší přiřazování URN:NBN, a zároveň disponuje více kódy registrátora (sigla, část B URN:NBN). Správce registrátora je oprávněn:
   * přidávat, upravovat a odstraňovat digitální knihovny registrátora. Digitální knihovnu není možné odstranit, pokud tato zpřístupňuje alespoň jednu digitální instanci některého digitálního dokumentu.
   * přidávat, upravovat a odstraňovat katalogy všech registrátora.
