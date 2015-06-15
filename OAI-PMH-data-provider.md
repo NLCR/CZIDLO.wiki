@@ -3,7 +3,7 @@
 ## Protokol OAI-PMH ##
 http://www.openarchives.org/OAI/openarchivesprotocol.html
 
-Tento protokol slouží k hromadnému sklízení metadatových záznamů různých repozitářů, jako jsou katalogy, digitální khihovny, apod.
+Tento protokol slouží k hromadnému sklízení metadatových záznamů různých repozitářů, jako jsou katalogy, digitální knihovny, apod.
 Jde o aplikační protokol nad HTTP. Autentizaci a autorizaci protokol neřeší, všechny záznamy jsou veřejně dostupné komukoliv.
 
 ### Příklady ###
@@ -39,7 +39,7 @@ Jiné sety definovány nejsou.
 ### Příklad ###
 http://resolver.nkp.cz/OaiPmhProvider/provider?verb=GetRecord&metadataPrefix=oai_dc&identifier=urn:nbn:cz:aba001-0005du
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
     <responseDate>2012-06-27T17:58:13Z</responseDate>
