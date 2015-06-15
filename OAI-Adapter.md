@@ -87,7 +87,7 @@ resp.
 java -jar oaiAdapter-3.0.jar C:\path\to\configuration.properties
 ```
 Příklad konfiguračního souboru:
-```
+```bash
 ###################
 #  OAI PROVIDER   #
 ###################
