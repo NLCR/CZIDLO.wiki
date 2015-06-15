@@ -1,6 +1,6 @@
 # Úvod #
 
-URN:NBN Resolver sestává ze tří webových aplikací a několika dalších sdílených modulů. Vzájemné závislosti jsou definovány pomocí Apache Maven. Následující diagram zobrazuje vzájemné závislost mezi moduly (externí knihovny nejsou znázorněny).
+URN:NBN Resolver sestává ze tří webových aplikací a několika dalších sdílených modulů. Vzájemné závislosti jsou definovány pomocí mavenu. Následující diagram zobrazuje vzájemné závislost mezi moduly (externí knihovny nejsou znázorněny).
 
 ![https://dl.dropbox.com/u/7787647/resolver-wiki-images/architecture.jpg](https://dl.dropbox.com/u/7787647/resolver-wiki-images/architecture.jpg)
 
@@ -27,4 +27,4 @@ Veškeré moduly jsou napsány v jazyce Java 6. Webové aplikace, distribuované
 
 # Build ze zdrojových kódů #
 K vybudování jednotlivých aplikací není potřeba instalovat žádné další knihovny do lokálního repozitáře - všechny závislosti by měly být dostupné z Maven Central Repository.
-Pro vytvoření war archivu některé z webových aplikací stačí tedy pomocí svn stáhnout zdrojové kódy a v kořenovém adresáři vybrané aplikace spustit _maven install_.
+Pro vytvoření war archivu některé z webových aplikací stačí tedy stáhnout zdrojové kódy a v kořenovém adresáři vybrané aplikace spustit _maven install_.
