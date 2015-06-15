@@ -60,5 +60,7 @@ Oproti V2 došlo k následujícím změnám:
       * celkově nebyl žádný povolený znak zakázán, naopak přibyly tyto nově povolené znaky: **`? [ ] ; & = / #`**
   * import digitální instance
     * vstupní data musí být validní podle http://resolver.nkp.cz/api/v3/digInstImport.xsd
+  * přidána operace deaktivace urn:nbn (bez předchůdců/následníků)
 
-Podrobná specifikace API v3 je dostupná [zde](https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdFZ3MjBOb2s2UlZtb0ZqbV93WWJ4ZGc).
+Detailní specifikace operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs:
+https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdFZ3MjBOb2s2UlZtb0ZqbV93WWJ4ZGc
