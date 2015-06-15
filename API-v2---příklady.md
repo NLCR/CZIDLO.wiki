@@ -13,7 +13,7 @@ Zde jsou uvedeny příklady použití některých operací API v2 s ukázkami vs
 GET http://resolver.nkp.cz/api/v2/registrars
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <r:registrars xmlns:r="http://resolver.nkp.cz/v2/">
     <r:registrar code="boa001">
@@ -35,7 +35,7 @@ GET http://resolver.nkp.cz/api/v2/registrars
 GET http://resolver.nkp.cz/api/v2/registrars/boa001
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <registrar xmlns="http://resolver.nkp.cz/v2/" code="boa001">
     <created>2012-02-08T06:34:03.434+01:00</created>
@@ -72,7 +72,7 @@ GET http://resolver.nkp.cz/api/v2/registrars/boa001
 POST http://resolver.nkp.cz/api/v2/registrars/boa001/urnNbnReservations?size=5
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urnNbnReservation xmlns="http://resolver.nkp.cz/v2/">
     <urnNbn>urn:nbn:cz:boa001-000006</urnNbn>
@@ -91,7 +91,7 @@ POST http://resolver.nkp.cz/api/v2/registrars/boa001/urnNbnReservations?size=5
 GET http://resolver.nkp.cz/api/v2/registrars/boa001/urnNbnReservations
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urnNbnRerservations xmlns="http://resolver.nkp.cz/v2/">
     <maxReservationSize>100</maxReservationSize>
@@ -119,7 +119,7 @@ GET http://resolver.nkp.cz/api/v2/registrars/boa001/urnNbnReservations
 POST http://resolver.nkp.cz/api/v2/registrars/boa001/digitalDocuments
 ```
 V těle http dotazu se nachází tento obsah:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <r:import xmlns:r="http://resolver.nkp.cz/v2/">
     <r:monograph>
@@ -171,7 +171,7 @@ V těle http dotazu se nachází tento obsah:
 </r:import>
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urnNbn xmlns="http://resolver.nkp.cz/v2/">
     <status>ACTIVE</status>
@@ -188,7 +188,7 @@ V těle http dotazu se nachází tento obsah:
 POST http://resolver.nkp.cz/api/v2/registrars/boa001/digitalDocuments
 ```
 V těle http dotazu se nachází tento obsah:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <r:import xmlns:r="http://resolver.nkp.cz/v2/">
     <r:monograph>
@@ -241,7 +241,7 @@ V těle http dotazu se nachází tento obsah:
 </r:import>
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urnNbn xmlns="http://resolver.nkp.cz/v2/">
     <status>ACTIVE</status>
@@ -263,7 +263,7 @@ Vstup a výstup vypadá stejně, jako u předchozí operace (registrace DD - URN
 GET http://resolver.nkp.cz/api/v2/registrars/boa001/digitalDocuments
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <r:digitalDocuments xmlns:r="http://resolver.nkp.cz/v2/">
     <r:count>1</r:count>
@@ -279,7 +279,7 @@ GET http://resolver.nkp.cz/api/v2/registrars/boa001/digitalDocuments/id/K4_p
 id/uuid:123
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <digitalDocument xmlns="http://resolver.nkp.cz/v2/">
     <created>2012-02-08T06:34:03.434+01:00</created>
@@ -351,14 +351,14 @@ Tělo dotazu pak obsahuje novou hodnotu identifikátoru, zde:
 1234
 ### Response ###
 #### Pokud digitální dokument identifikátor tohoto typu zatím neměl ####
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <id xmlns="http://resolver.nkp.cz/v2/">
     <newValue>1234</newValue>
 </id>
 ```
 #### Pokud identifikátor existoval, je jeho hodnota změněna ####
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <id xmlns="http://resolver.nkp.cz/v2/">
     <newValue>1234</newValue>
@@ -374,7 +374,7 @@ Tělo dotazu pak obsahuje novou hodnotu identifikátoru, zde:
 POST http://resolver.nkp.cz/api/v2/resolver/urn:nbn:cz:boa001-000001/digitalInstances
 ```
 Tělo dotazu pak obsahuje:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <r:digitalInstance xmlns:r="http://resolver.nkp.cz/v2/" active="true">
 <r:url>http://kramerius3.mzk.cz/kramerius/handle/BOA001/935239</r:url>
@@ -384,7 +384,7 @@ Tělo dotazu pak obsahuje:
 </r:digitalInstance>
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <r:digitalInstance xmlns:r="http://resolver.nkp.cz/v2/" active="true">
     <id type="INTERNAL">5</id>
@@ -403,7 +403,7 @@ Tělo dotazu pak obsahuje:
 GET http://resolver.nkp.cz/api/v2/resolver/urn:nbn:cz:boa001-000001/digitalInstances
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <digitalInstances xmlns="http://resolver.nkp.cz/v2/">
     <digitalInstance active="true">
@@ -444,7 +444,7 @@ GET http://resolver.nkp.cz/api/v2/urnnbn/urn:nbn:cz:boa001-000056
 ```
 ### Response ###
 #### Pokud je urn:nbn používané ####
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urnNbn xmlns="http://resolver.nkp.cz/v2/">
     <status>ACTIVE</status>
@@ -455,7 +455,7 @@ GET http://resolver.nkp.cz/api/v2/urnnbn/urn:nbn:cz:boa001-000056
 </urnNbn>
 ```
 #### Pokud je URN:NBN rezervované ####
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urnNbn xmlns="http://resolver.nkp.cz/v2/">
     <status>RESERVED</status>
@@ -465,7 +465,7 @@ GET http://resolver.nkp.cz/api/v2/urnnbn/urn:nbn:cz:boa001-000056
 </urnNbn>
 ```
 #### A pokud je zatím volné ####
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urnNbn xmlns="http://resolver.nkp.cz/v2/">
     <status>FREE</status>
@@ -482,7 +482,7 @@ GET http://resolver.nkp.cz/api/v2/urnnbn/urn:nbn:cz:boa001-000056
 GET http://resolver.nkp.cz/api/v2/digitalInstances
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <r:digitalInstances xmlns:r="http://resolver.nkp.cz/v2/">
     <r:totalCount>4</r:totalCount>
@@ -497,7 +497,7 @@ GET http://resolver.nkp.cz/api/v2/digitalInstances
 GET http://resolver.nkp.cz/api/v2/digitalInstances/id/1
 ```
 ### Response ###
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <digitalInstance xmlns="http://resolver.nkp.cz/v2/" active="true">
     <id type="INTERNAL">1</id>
