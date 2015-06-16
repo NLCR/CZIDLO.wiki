@@ -1,7 +1,12 @@
 # Přehled změn #
 
-## 4.2 ##
+## 4.2.2 ##
+* opravy chyb
 
+## 4.2.1 ##
+* oprava chyby [#98](https://github.com/NLCR/CZIDLO/issues/98)
+
+## 4.2 ##
 * opravy chyb:
   * změna archivátora [#91](https://github.com/NLCR/CZIDLO/issues/91)
   * poznámka u deaktivace urn:nbn [#92](https://github.com/NLCR/CZIDLO/issues/92)
