@@ -26,3 +26,21 @@ V kategorii „PLÁNOVÁNÍ PROCESŮ“ v rámci webové aplikace je v záložce
 * __Záznamy postrádající klíčové identifikátory__ - Parametry této kategorie jsou tři klasické identifikátory – Číslo České národní bibliografie (čČNB), ISBN, ISSN. Vybrání parametru znamená požadavek takové množiny výpisů URN:NBN záznamů, která neobsahuje dané identifikátory. Absence těchto identifikátorů může někdy poukazovat na významnou chybu v produkci digitalizovaných dokumentů. Parametry této kategorie mají povahu konjunkce.
 * __Počet digitálních instancí__ - Tato kategorie obsahuje jediný parametr, jehož označením bude vygenerován výpis obsahující u každého URN:NBN záznamu počet digitálních instancí k danému záznamu (tj. k danému digitálnímu dokumentu označenému identifikátorem URN:NBN), tedy na kolika internetových adresách URL je daný dokument zpřístupňován uživateli.
 * __Platnost URN:NBN__ - Tato kategorie obsahuje tři parametry, jež se vzájemně vylučují: všechny, aktivní, neaktivní. Aktivní URN:NBN je takové, jež označuje funkční dokument (dokument, který je buď uložen v digitálním repozitáři, nebo současně též v digitální knihovně, a který není ve vztahu k jinému dokumentu předchůdcem). Neaktivní URN:NBN je takové, které označuje nefunkční dokument (takový, který je ve vztahu k jinému dokumentu předchůdcem, nebo takový, který zanikl).
+
+## Úprava a rozšíření manuálního vkládání záznamů k URN:NBN ##
+Tato změna rozšiřuje manuální vkládání metadatových záznamů k digitálnímu dokumentu (URN:NBN) o následující možnosti:
+
+* kategorizace digitálního dokumentu typu analytikum podle atributu „e-born“ ANO / NE (atribut „NE“ logicky implikuje, že jde o digitalizovaný dokument)
+* vyplnění metadatových položek v kategorii digitální instance v pozdější fázi procesu manuálního vkládání (po přidělení/potvrzení URN:NBN)
+* editování stávajících metadatových položek v kategorii digitální instance v pozdější fázi procesu manuálního vkládání
+
+Při editaci (aktualizaci) stávajícího obsahu metadatové položky „URL“ (tj. konkrétní URL adresy) v kategorii digitální instance je archivována (deaktivována) digitální instance s původní URL a vytvořena nová digitální instance s aktuální URL. Podobně, jako se chová proces OAI Adapter.
+
+Pozn.: v případě obsahů ostatních metadatových položek v kategorii digitální instance nejsou archivovány původní obsahy těchto polí (důvod: irelevantní).
+
+## Editace webového rozhraní kurátorem ##
+
+Zde se jedná o dvě změny. Tyto funkce slouží kurátorovi pro úpravy webového rozhraní resolveru, které je hlavním přístupovým bodem pro čtenáře a zástupce registrátorů.
+
+* __Editace obsahů panelů info a pravidla__: Byl zjednodušen způsob editace obsahů panelů info a pravidla. Editace jejich obsahů je nyní řešena uživatelsky přívětivým způsobem - přes webové rozhraní. Doposud bylo nutné editovat soubory na serveru. Byl využit GWT plugin pro editaci textu s možností volby velikosti písma, zvýraznění, podtržení či barvy textu. Obsah se ukládá do databáze.
+* __Možnost měnit pořadí v seznamu registrátorů/archivátorů, nebo záznamy skrýt__: Řazení v seznamu registrátorů a archivátorů umožňuje kurátorovi měnit pořadí v seznamu podle důležitosti daného registrátora nebo archivátora, a to buď metodou „drag and drop“, nebo zadáním pořadí do okénka u daného registrátora nebo archivátora. Skrytí záznamu o registrátorovi nebo archivátorovi umožňuje skrýt pro webové uživatele ty instituce, pro které kurátor z nějakého důvodu nepovažuje za vhodné, aby se zobrazovali (i přihlášeným uživatelům kromě těch s právy kurátora).
