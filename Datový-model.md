@@ -23,8 +23,7 @@ Intelektuální entita (IE) má stejný význam jako v [R1](https://code.google.
 manifest jednotky předlohy, která byla digitalizována.
 Intelektuální entitu digitálně reprezentuje jeden nebo více digitálních dokumentů. Více existujících digitálních dokumentů jedné IE znamená, že bylo digitalizováno několik jednotek manifestu téhož díla. Není
 důležité, zda šlo o různé jednotky, zásadní je, že proběhlo více digitalizací.
-Záznam IE je uložen v tabulce IntelectualEntity a podle typu IE dále v ta-
-bulkách _IeIdentifier_, _Originator_,_Publication_,_SourceDocument_.
+Záznam IE je uložen v tabulce IntelectualEntity a podle typu IE dále v tabulkách _IeIdentifier_, _Originator_,_Publication_,_SourceDocument_.
 
 
 #### Typy intelektuálních entit ####
