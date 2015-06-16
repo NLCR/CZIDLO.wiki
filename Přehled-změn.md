@@ -1,5 +1,50 @@
 # Přehled změn #
 
+## 4.2 ##
+
+* opravy chyb:
+  * změna archivátora [#91](https://github.com/NLCR/CZIDLO/issues/91)
+  * poznámka u deaktivace urn:nbn [#92](https://github.com/NLCR/CZIDLO/issues/92)
+  * kolapsování mezer u výsledků vyhledávání [#84](https://github.com/NLCR/CZIDLO/issues/84)
+  * zobrazování registrar-scope identifikátorů ve webovém rozhraní [#15](https://github.com/NLCR/CZIDLO/issues/15)
+  * okno s právy k registrátorům - přetéká obrazovka [#25](https://github.com/NLCR/CZIDLO/issues/25)
+  * nekorektní chybový kód API při registraci dokumentu (BY_RESERVATION) s nesouhlasícím kódem registrátora [#69](https://github.com/NLCR/CZIDLO/issues/69)
+  * chybová hláška při nemožnosti odstranit registrátora [#19](https://github.com/NLCR/CZIDLO/issues/19)
+  * odhlášení uživatele při vypršení session [#95](https://github.com/NLCR/CZIDLO/issues/95)
+* změna způsobu ukládání hesel - hesla nejsou nadále uloženy v databázi v čisté formě, ale jako hash (s použitím náhodné soli)
+* vylepšené vyhledávání ve webovém rozhraní
+  * části názvových údajů (doposud nutná přesná shoda)
+  * nezávisle na velikosti písmen
+  * stránkování výsledků
+  * oprava  [#96](https://github.com/NLCR/CZIDLO/issues/96) 
+  * oprava  [#97](https://github.com/NLCR/CZIDLO/issues/97)
+* logování nevalidních ISBN/ISSN/čČNB při registraci DD přes API
+* favicon
+
+## 4.1 ##
+* oprava chyby ve vyhledávání zanesené ve verzi 4.0
+* proces Export URN:NBN
+  * kódy registrátorů v dialogu pro naplánování procesu seřazeny alfabeticky [#87](https://github.com/NLCR/CZIDLO/issues/87)
+  * v dialogu pro naplánování procesu defaultně vybrány kódy všech registrátorů
+  * v dialogu pro naplánování procesu defaultně vybrány typy intelektuálních entit
+  * v dialogu pro naplánování procesu počáteční datum vždy inicializováno na 1. 9. 2012
+  * oprava chybného obsahu při missingISBN=true [#90](https://github.com/NLCR/CZIDLO/issues/90)
+
+## 4.0 ##
+* možnost ručního řazení registrátorů/archivátorů administrátorem v jejich seznamech ve webovém rozhraní
+* možnost skrytí záznamu registrátora/archivátor ve webovém rozhraní
+* obsah záložek info a pravidla lze editovat přes webové rozhraní včetně formátování
+* aplikaci web je možné provozovat v read-only režimu
+* konfigurovatelné URL přihlašovací stránky
+* v aplikaci web sjednoceno logování chyb u služeb na serveru
+* v aplikaci web sjednoceno zobrazování chyb na klientovi - asynchroní serverové operace při neúschěchu neotvírají dialogová Alert okna, ale vypisují chybové hlášky do konzole. Dialogové okno se zobrazí pouze pokud nastane chyba po akci uživatele.
+* pro vývojáře: zjednodušení sestavení všech modulů (mavenizace včetně modulu web)
+* během ručního vkládání je možné upravovat/deaktivovat vytvořené digitální instance
+* digitální instance lze upravovat i později (ve vyhledávání)
+* v hlavičce webového rozhraní se zobrazuje verze aplikace
+* více parametrů pro filtrování výsledků procesu Export URN:NBN do CSV - omezení na registrátory, datum registrace dokumentu, druh dokumentu, absence identifikátorů (čČNB, ISBN, ISSN), platnost záznamu (aktivní, deaktivovaný).
+Podrobnější popis najdete na https://github.com/NLCR/CZIDLO/wiki/Zm%C4%9Bny-ve-verzi-4.
+
 ## 3.0 ##
   * URN:NBN Resolver přejmenován na CZIDLO
   * drobné změny v designu webového rozhraní
