@@ -17,10 +17,10 @@ Jedná se o **RESTful webové API**. Pro autentizaci je použita metoda _Basic a
 
 # Verze API #
 
-## ~~verze 1~~ ##
+## ~~Verze 1~~ ##
 Za první verzi API je považováno API předchozí implementace Resolveru, viz http://code.google.com/p/urnnbnresolver/. API obsahovalo jen rezolvování. Tato verze API není nadále podporována.
 
-## verze 2 ##
+## Verze 2 ##
   * uri prefix **/api/v2/**
   * První verze aktuální implementace. Ukázky vstupních a výstupních dat jsou dostupné [zde](http://code.google.com/p/urnnbn-resolver-v2/wiki/apiV2).
   * Tato verze API je stále funkční, je ale doporučeno přejít na V3 (v2 deprecated).
@@ -31,9 +31,10 @@ Vstupní data musí být validní:
   * podle http://resolver.nkp.cz/api/v2/digDocRegistration.xsd pro registraci digitálního dokumentu
   * podle http://resolver.nkp.cz/api/v2/digInstImport.xsd pro import digitální instance
 
-Podrobná specifikace API v2 je dostupná [zde](https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdGxGVUFITE1lVUk5blkyZ2ZIc3RuT1E).
+### Podrobná specifikace API v2 ###
+Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdGxGVUFITE1lVUk5blkyZ2ZIc3RuT1E
 
-## verze 3 ##
+## Verze 3 ##
 Aktuálně preferovaný způsob importu dat představuje API v3.
 Oproti V2 došlo k následujícím změnám:
   * uri prefix **/api/v3/**
@@ -62,5 +63,5 @@ Oproti V2 došlo k následujícím změnám:
     * vstupní data musí být validní podle http://resolver.nkp.cz/api/v3/digInstImport.xsd
   * přidána operace deaktivace urn:nbn (bez předchůdců/následníků)
 
-Detailní specifikace operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs:
-https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdFZ3MjBOb2s2UlZtb0ZqbV93WWJ4ZGc
+### Podrobná specifikace API v3 ###
+Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdFZ3MjBOb2s2UlZtb0ZqbV93WWJ4ZGc
