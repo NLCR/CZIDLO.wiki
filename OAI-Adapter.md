@@ -1,5 +1,5 @@
 
-
+3.0
 # OAI Adapter #
 OAI Adapter je nástroj pro ulehčení vkládání a aktualizací digitálních instancí, případně registraci digitálních dokumentů. Je určen pro ty digitální knihovny, které disponují OAI-PMH rozhraním. Skládá se z těchto komponent:
   * OAI Harvester - sklízí záznamy z OAI-PMH rozhraní digitální knihovny
@@ -80,11 +80,11 @@ Dialog pro spouštění procesu vyžaduje zadání parametrů, jako je url OAI-P
 ## lokálně ##
 OAI Adapter je dostupný ve formě jar balíku, viz. sekce Download. Pro jeho spuštění je potřeba Java ve verzi alespoň 1.6. Jediným vstupním parametrem je soubor obsahující konfiguraci.
 ```
-java -jar oaiAdapter-3.0.jar /path/to/configuration.properties
+java -jar oaiAdapter.jar /path/to/configuration.properties
 ```
 resp.
 ```
-java -jar oaiAdapter-3.0.jar C:\path\to\configuration.properties
+java -jar oaiAdapter.jar C:\path\to\configuration.properties
 ```
 Příklad konfiguračního souboru:
 ```bash
