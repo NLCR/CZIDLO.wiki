@@ -2,9 +2,9 @@
 3.0
 # OAI Adapter #
 OAI Adapter je nástroj pro ulehčení vkládání a aktualizací digitálních instancí, případně registraci digitálních dokumentů. Je určen pro ty digitální knihovny, které disponují OAI-PMH rozhraním. Skládá se z těchto komponent:
-  * OAI Harvester - sklízí záznamy z OAI-PMH rozhraní digitální knihovny
-  * Transformer - transformuje sklizené záznamy na data pro _CZIDLO API_. Tedy na vstup operace _registrace digitálního dokumentu_ a na vstup operace _import digitální instance_. Transformace jsou realizovány pomocí technologie XSLT (verze 1.0). Jsou proto potřeba vždy dva XSLT soubory.
-  * Resolver connector - modul přistupující k _CZIDLO API_. Provádí operace _registrace DD_, _import DI_ a některé další.
+  * __OAI Harvester__ - sklízí záznamy z OAI-PMH rozhraní digitální knihovny
+  * __Transformer__ - transformuje sklizené záznamy na data pro _CZIDLO API_. Tedy data na vstupu operace _registrace digitálního dokumentu_ a operace _import digitální instance_. Transformace jsou realizovány pomocí technologie XSLT (verze 1.0). Jsou proto potřeba vždy dva XSLT soubory.
+  * __CZIDLO Connector__ - modul přistupující k _CZIDLO API_. Provádí operace _registrace DD_, _import DI_ a některé další.
 
 # Průběh #
 OAI Adapter je možné chápat jako proces, jehož jedno spuštění probíhá zjednodušeně takto:
@@ -127,5 +127,4 @@ oaiAdapter.digInstImportXsdUrl=http://resolver.nkp.cz/api/v3/digInstImport.xsd
 oaiAdapter.reportFile=/home/martin/tmp/oaiAdapter/report.txt
 
 ```
-
 
