@@ -6,7 +6,7 @@ CZIDLO je softwarový nástroj pro podporu národního systému trvalé identifi
 1. přidělování identifikátorů URN:NBN (automatizovaně prostřednictvím komunikačního aplikačního programového rozhraní nebo manuálně přes webové rozhraní) výměnou za metadata identifikovaných dokumentů,
 2. správa identifikátorů (např.jejich deaktivace) a k nim přidružených metadat,
 3. vkládání a dodatečná aktualizace adres URL digitálních dokumentů, kterým byl přidělen identifikátor URN:NBN (manuálně přes webové rozhraní/automatizovaně přes API/utilitou OAI Adapter),
-4. přesměrovávací služba (resolver) zajišťující přesměrovávání webového prohlížeče z URN:NBN na aktuální URL umístění dokumentu, případně na záznam dokumentu v resolveru,
+4. přesměrovávací služba (resolver) zajišťující přesměrovávání webového prohlížeče z URN:NBN na aktuální URL umístění dokumentu, případně na metadatový záznam dokumentu v systému,
 5. správa uživatelských účtů, práv a záznamů registrátorů (včetně digitálních knihoven a katalogů registrátorů) přes webové rozhraní,
 6. vyhledávání záznamů přes webové rozhraní,
 7. spouštění procesů na straně serveru přes webové rozhraní (OAI Adapter, export seznamu identifikátorů),
