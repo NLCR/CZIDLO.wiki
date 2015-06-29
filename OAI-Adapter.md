@@ -43,31 +43,31 @@ XSL transformace se používají k výrobě vstupů pro operace _registrace DD_ 
 ## Příklady ##
 ### Časopis Duha Moravské zemské knihovny ###
   * [Původní záznamy poskytnuté OAI Providerem webu Duha ve formátu oai\_dc](http://duha.mzk.cz/oai?verb=ListRecords&metadataPrefix=oai_dc)
-  * [Jeden záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiDuha.xml)
+  * [Jeden záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiDuha.xml)
   * Vstup operace _Registrace DD_
-    1. [XSL transformace](http://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_import.xsl)
-    1. [transformovaný záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationDuha.xml)
+    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_import.xsl)
+    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationDuha.xml)
   * Vstup operace _Import DI_
-    1. [XSL transformace](http://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_digital_instance.xsl)
-    1. [transformovaný záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportDuha.xml)
+    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_digital_instance.xsl)
+    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportDuha.xml)
 ### Staré mapy MZK ###
   * [Původní záznamy starých map ve formátu marc21 (resp. marcxml)](http://oai.mzk.cz/MoZaKi/?verb=ListRecords&metadataPrefix=marc21&set=collection:oldMaps)
-  * [Jeden záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiOldMaps.xml)
+  * [Jeden záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiOldMaps.xml)
   * Vstup operace _Registrace DD_
-    1. [XSL transformace](http://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/marc21_stmpa_import.xsl)
-    1. [transformovaný záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationOldMaps.xml)
+    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/marc21_stmpa_import.xsl)
+    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationOldMaps.xml)
   * Vstup operace _Import DI_
-    1. [XSL transformace](http://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/marc21_stmpa_digital_instance.xsl)
-    1. [transformovaný záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportOldMaps.xml)
+    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/marc21_stmpa_digital_instance.xsl)
+    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportOldMaps.xml)
 ### Periodika z Krameria MZK ###
   * [Záznamy z OAI Provideru Krameria ve formátu oai\_dc](http://kramerius.mzk.cz/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc&set=periodical)
-  * [Jeden záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiKramerius.xml)
+  * [Jeden záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiKramerius.xml)
   * Vstup operace _Registrace DD_
-    1. [XSL transformace](http://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_kramerius_periodical_import.xsl)
-    1. [transformovaný záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationKramerius.xml)
+    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_kramerius_periodical_import.xsl)
+    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationKramerius.xml)
   * Vstup operace _Import DI_
-    1. [XSL transformace](http://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_kramerius_periodical_digital_instance.xsl)
-    1. [transformovaný záznam](https://code.google.com/p/urnnbn-resolver-v2/source/browse/trunk/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportKramerius.xml)
+    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_kramerius_periodical_digital_instance.xsl)
+    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportKramerius.xml)
 
 # Spuštění #
 OAI Adapter je možné spouštět dvěma způsoby:
