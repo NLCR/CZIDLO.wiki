@@ -115,9 +115,9 @@ oaiAdapter.resolver.registrarCode=duha
 oaiAdapter.digDocRegistrationXsl=/home/martin/NetBeansProjects/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_import.xsl
 oaiAdapter.digInstImportXsl=/home/martin/NetBeansProjects/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_digital_instance.xsl
 
-######################################
-#  XSD FOR RESOLVER OPERATION DATA   #
-######################################
+#########################################
+#  XSD FOR VALIDATING CZIDLO API INPUTS #
+#########################################
 oaiAdapter.digDocRegistrationXsdUrl=http://resolver.nkp.cz/api/v3/digDocRegistration.xsd
 oaiAdapter.digInstImportXsdUrl=http://resolver.nkp.cz/api/v3/digInstImport.xsd
 
