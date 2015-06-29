@@ -2,7 +2,7 @@
 
 URN:NBN Resolver sestává ze tří webových aplikací a několika dalších sdílených modulů. Vzájemné závislosti jsou definovány pomocí mavenu. Následující diagram zobrazuje vzájemné závislost mezi moduly (externí knihovny nejsou znázorněny).
 
-![https://dl.dropbox.com/u/7787647/resolver-wiki-images/architecture.jpg](https://dl.dropbox.com/u/7787647/resolver-wiki-images/architecture.jpg)
+![Moduly CZIDLO](https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/architecture.jpg)
 
 # Popis modulů #
   * **core** obsahuje třídy používané všemi ostatními moduly, zejména _DTO_ objekty přenášející data z databáze, přes servisní vrstvu do prezentační vrstvy a zpět.
