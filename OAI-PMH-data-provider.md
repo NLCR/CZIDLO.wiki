@@ -25,9 +25,12 @@ http://oai.mzk.cz/?verb=GetRecord&metadataPrefix=ese&identifier=oai%3Aaleph.mzk.
 Seznam vrácených záznamů/identifikátorů je možné omezit množinou (set) a časovými známkami vzniku/poslední změny záznamu.
 Při velkém počtu vracených záznamů/identifikátorů tyto nejsou vráceny všechny, ale je nutné dotazů provést několik a seznam stahovat po částach (_Flow controll_ pomocí _resumptionToken_).
 
-## Provider pro URN:NBN Resolver ##
-Funkci OAI-PMH Data provider realizuje aplikace **OaiPmhProvider**. Příkladem pro Resolver dostupný na http://resolver.nkp.cz je provider dostupný na
-http://resolver.nkp.cz/OaiPmhProvider/provider, přičemž existuje také jednoduché webové rozhraní - http://resolver.nkp.cz/OaiPmhProvider.
+## OAI-PMH Provider systému CZIDLO ##
+OAI-PMH Data provider je rozhraní, které umožňuje z daného informačního systému sklízet metadata. Pro CZIDLO plní tuto funkci aplikace **oaiPmhProvider**. 
+
+Konkrétně pro http://resolver.nkp.cz:
+* samotný provider: http://resolver.nkp.cz/oaiPmhProvider/provider
+* jednoduché webové rozhraní: http://resolver.nkp.cz/oaiPmhProvider
 
 ### Identifikátory ###
 Idenitifikátory jsou URN:NBN ve základní podobě (např. urn:nbn:cz:aba001-0005du). Sklízí se tedy záznamy digitálních dokumentů, ke kterým jsou připojeny záznamy jejich intelektuální entity, registrátora a archivátora.
