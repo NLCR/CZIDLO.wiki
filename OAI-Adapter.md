@@ -12,12 +12,14 @@ OAI Adapter je možné chápat jako proces, jehož jedno spuštění probíhá z
   * Harvester postupně sklízí záznamy z OAI providera digitální knihovny
   * Pro každý záznam pak:
     1. Sklizený záznam se transformuje jednak na vstup operace _registrace DD_, jednak na vstup operace _import DI_
-    1. Pokud digitální dokument není v CZIDLO nalezen, je provedena  _registrace digitálního dokumentu_, vstupem je xml dokument odvozený (transformovaný) ze záznamu z OAI.
-    1. Import digitální instance, deaktivace neaktuální DI.
+    2. Vstupy obou transformací jsou validovány podle xsd. Je tedy nutné, aby byly vytvořeny oba validní záznamy.
+    3. Pokud digitální dokument není v CZIDLO nalezen, je provedena  _registrace digitálního dokumentu_, vstupem je xml dokument odvozený (transformovaný) ze záznamu z OAI.
+    4. Import digitální instance, deaktivace neaktuální DI.
       1. Pro kombinaci DD + registrátor + digitální knihovna je nalezena DI. Ta může existovat nejvýše jedna.
-      1. Pokud taková DI neexistuje, je importovaná nová DI odvozená z OAI záznamu (_připravená DI_).
-      1. Pokud DI existuje a neliší se od _připravené DI_, pokračuje se dalším záznamem.
-      1. Pokud se DI liší (změna url, případně dostupnosti), je aktuální DI deaktivována a importována _připravená DI_.
+      2. Pokud taková DI neexistuje, je importovaná nová DI odvozená z OAI záznamu (_připravená DI_).
+      3. Pokud DI existuje a neliší se od _připravené DI_, pokračuje se dalším záznamem.
+      4. Pokud se DI liší (změna url, případně dostupnosti), je aktuální DI deaktivována a importována _připravená DI_.
+
 
 OAI Adapter tedy primárně zajišťuje aktuálnost DI. To je potřeba například v následujících situacích:
   * Změní se url digitální knihovny a proto i url na jednotlivé tituly (url je hlavní částí DI).
