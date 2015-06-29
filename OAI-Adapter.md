@@ -1,5 +1,3 @@
-
-3.0
 # OAI Adapter #
 OAI Adapter je nástroj pro ulehčení vkládání a aktualizací digitálních instancí, případně registraci digitálních dokumentů. Je určen pro ty digitální knihovny, které disponují OAI-PMH rozhraním. Skládá se z těchto komponent:
   * __OAI Harvester__ - sklízí záznamy z OAI-PMH rozhraní digitální knihovny
@@ -104,7 +102,7 @@ oaiAdapter.oai.metadataPrefix=oai_dc
 #oaiAdapter.oai.setSpec=collection:mollMaps
 
 ###################
-#    RESOLVER     #
+#    CZIDLO API   #
 ###################
 oaiAdapter.resolver.apiUrl=resolver.nkp.cz/api
 oaiAdapter.resolver.login=martin
