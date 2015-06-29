@@ -1,6 +1,3 @@
-
-
-
 # Datový model #
 
 Datový model vychází z [datového modelu R1](http://code.google.com/p/urnnbnresolver/wiki/UpravaDatoveStruktury) a je dále rozšířen tak, aby byly splněny nové požadavky na systém.
@@ -8,12 +5,12 @@ Datový model vychází z [datového modelu R1](http://code.google.com/p/urnnbnr
 ## Koncepční model ##
 Následující obrázek popisuje vztahy mezi základními objekty.
 
-![https://dl.dropbox.com/u/7787647/resolver-wiki-images/simplified_data_model.jpg](https://dl.dropbox.com/u/7787647/resolver-wiki-images/simplified_data_model.jpg)
+![https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/simplified_data_model.jpg](https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/simplified_data_model.jpg)
 
 ## Fyzický model ##
 
 Realné vztahy mezi tabulkami v databázi ilustruje následující datový model.
-![https://dl.dropbox.com/u/7787647/resolver-wiki-images/physical_model.png](https://dl.dropbox.com/u/7787647/resolver-wiki-images/physical_model.png)
+![https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/physical_model.png](https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/physical_model.png)
 
 ## Popis jednotlivých objektů ##
 Dále popíšeme sémantiku jednotlivých objektů (kvůli vyhrazenému termínu _Intelektuální entita_ zde budeme databázové entity nazývat objekty) a vztahy mezi nimi.
@@ -29,7 +26,7 @@ Záznam IE je uložen v tabulce IntelectualEntity a podle typu IE dále v tabulk
 #### Typy intelektuálních entit ####
 Systém pracuje s několika typy intelektuálních entit. Vztahy mezi nimi,
 zejména dědičnost, ilustruje následující obrázek.
-![https://dl.dropbox.com/u/7787647/resolver-wiki-images/intelectual_entities_conceptual.jpg](https://dl.dropbox.com/u/7787647/resolver-wiki-images/intelectual_entities_conceptual.jpg)
+![https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/intelectual_entities_conceptual.jpg](https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/intelectual_entities_conceptual.jpg)
 
 Typ dokumentu je určen atributem _entityType_, který obsahuje některou
 z hodnot **MONOGRAPH**, **MONOGRAPH\_VOLUME**, **PERIODICAL**, **PERIODICAL\_VOLUME**, **PERIODICAL\_ISSUE**, **THESIS**,
@@ -135,18 +132,3 @@ _Katalog_ (tabulka _Catalogue_) slouží k rezolvování na základě zdroje př
 
 ### Uživatelský účet ###
 Tabulka _UserAccount_ obsahuje všechny uživatelské účty. Binární atribut **isAdmin** udává, zda má uživatel práva provádět administraci samotného Rezolveru. Uživatel může mít právo spravovat jednoho a více registrátorů. Tento vztah je implementován vazební tabulkou _User\_Registrar_.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
