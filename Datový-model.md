@@ -131,4 +131,4 @@ _Katalog_ (tabulka _Catalogue_) slouží k rezolvování na základě zdroje př
 
 
 ### Uživatelský účet ###
-Tabulka _UserAccount_ obsahuje všechny uživatelské účty. Binární atribut **isAdmin** udává, zda má uživatel práva provádět administraci samotného Rezolveru. Uživatel může mít právo spravovat jednoho a více registrátorů. Tento vztah je implementován vazební tabulkou _User\_Registrar_.
+Tabulka _UserAccount_ obsahuje všechny uživatelské účty. Binární atribut **isAdmin** udává, zda má uživatel práva provádět administrátorské operace, jako je správa uživetelů, spouštění procesů, atd. Uživatel může mít právo spravovat jednoho a více registrátorů. Tento vztah je implementován vazební tabulkou _User\_Registrar_.
