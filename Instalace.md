@@ -21,7 +21,7 @@ V sekci [releases](https://github.com/NLCR/CZIDLO/releases) najdete vždy aktuá
 Nejprve je nutné stáhnout a rozbalit instalační balík.
 
 ## Inicializace databáze PostgreSQL ##
-Nejprve je potřeba vytvořit pro Resolver databázi pod některým databázovým uživatelem. Druhým krokem je vytvoření potřebných tabulek, sekvencí a indexů. K tomu slouží skript _initDatabase.sql_, který lze spustit např. programem psql.
+Nejprve je potřeba vytvořit primární databázi CZIDLO pod některým databázovým uživatelem. Druhým krokem je vytvoření potřebných tabulek, sekvencí a indexů. K tomu slouží skript _initDatabase.sql_, který lze spustit např. programem psql.
 
 Skript také vytvoří prvotního uživatele, který disponuje administrátorskými právy. Jeho přihlašovací údaje jsou:
   * jméno: **admin**
@@ -34,7 +34,7 @@ Pro Apache Tomcat stačí nakopírovat soubory **web.war**, **api.war** a **OaiP
 
 Není nutné instalovat všechny aplikace. Ty fungují nezávisle na sobě, takže můžete zvolit některé z dalších možností nasazení. Např:
   * web.war + api.war - pokud není požadováno rozhraní OAI-PMH
-  * api.war - jen pro importy a rezolovování (s tím, že část web bude dostupná jinde)
+  * api.war - jen pro importy a rezolvování (s tím, že část web bude dostupná jinde)
   * každý modul v jiném aplikačním serveru (případně na různých strojích) - kvůli lepšímu škálování.
 
 ## Napojení webových aplikací na databázi ##
@@ -44,7 +44,7 @@ Pool databázových připojení aplikace získávají od aplikačního serveru p
   * $TOMCAT\_HOME/webapps/$APPLICATION\_NAME/META-INF/context.xml - pro každou aplikaci zvlášť uvnitř nasazené aplikace
   * $TOMCAT\_HOME/conf/Catalina/localhost/$APPLICATION\_NAME.xml - pro každou aplikaci zvlášť mimo nasazené aplikace
 
-Nejflexibilnější je poslední možnost. Zdroje jsou definovány pro každou aplikaci zvlášť a je možné pro každou zvlášť nakonfigurovat _maxActive_, _maxIdle_, _maxWait_. Také není nutné konfiguraci změnit při nasazení nové verze Resolveru - definice JNDI zdroje v $TOMCAT\_HOME/conf/Catalina/localhost/$APPLICATION\_NAME.xml přebyje definici zdroje se stejným jménem v $TOMCAT\_HOME/webapps/$APPLICATION\_NAME/META-INF/context.xml.
+Nejflexibilnější je poslední možnost. Zdroje jsou definovány pro každou aplikaci zvlášť a je možné pro každou zvlášť nakonfigurovat _maxActive_, _maxIdle_, _maxWait_. Také není nutné konfiguraci změnit při nasazení nové verze CZIDLa - definice JNDI zdroje v $TOMCAT\_HOME/conf/Catalina/localhost/$APPLICATION\_NAME.xml přebije definici zdroje se stejným jménem v $TOMCAT\_HOME/webapps/$APPLICATION\_NAME/META-INF/context.xml.
 Pro více informací konzultujte [dokumentaci Tomcatu](http://tomcat.apache.org/tomcat-7.0-doc/config/context.html).
 
 Definice zdroje _databázové připojení_ pak vypadá nějak takto:
@@ -157,8 +157,8 @@ Existuje několik způsobů, jak zajistit komunikaci mezi webovým a aplikační
 Webový server pak může zajistit i další předzpracování paketů jako:
   * podporu HTTPS
   * přesměrování z HTTP na HTTPS, kde to je potřeba
-  * tento typ přesměrování:  http://myresolverdomain.cz/urn:nbn:cz:aba001-000001 --> http://mydomain.cz/api/v2/resolver/urn:nbn:cz:aba001-000001
-  * přesměrování http://myresolverdomain.cz --> http://myresolverdomain.cz/web
+  * tento typ přesměrování:  http://czidlo_domena.cz/urn:nbn:cz:aba001-000001 --> http://mydomain.cz/api/v2/resolver/urn:nbn:cz:aba001-000001
+  * přesměrování http://czidlo_domena.cz --> http://czidlo_domena.cz/web
   * rozložení zátěže mezi několik aplikačních serverů
 
 Pokud chcete používat API pro importy a jiné autorizované operace, je nutné nějak HTTPS zajistit.
@@ -167,8 +167,8 @@ Je také vhodné realizovat různá přesměrování, čehož v samotném Tomcat
 
 # Lokace aplikací #
 Bez jakéhokoliv přesměrování a pouze s aplikačním serverem jsou aplikaci dostupné na těchto url (až na doménu):
-  * http://myresolverdomain.cz:8080/web - primární webové rozhraní vyhledávání, administraci apod.
-  * http://myresolverdomain.cz:8080/api - API pro strojový přístup a také rezolvování
-  * http://myresolverdomain.cz:8080/OaiPmhProvider - OAI-PMH provider s jednoduchým webovým rozhraním
+  * http://czidlo_domena.cz:8080/web - primární webové rozhraní vyhledávání, administraci apod.
+  * http://czidlo_domena.cz:8080/api - API pro strojový přístup a také rezolvování
+  * http://czidlo_domena.cz:8080/OaiPmhProvider - OAI-PMH provider s jednoduchým webovým rozhraním
 
 Vždy by měla být dostupná alespoň instalace Národní Knihovny České republiky na adrese http://resolver.nkp.cz ([WEB](http://resolver.nkp.cz/web), [API](http://resolver.nkp.cz/api), [OAI-PMH Provider](http://resolver.nkp.cz/OaiPmhProvider)).
