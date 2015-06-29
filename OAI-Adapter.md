@@ -44,13 +44,13 @@ XSL transformace se používají k výrobě vstupů pro operace _registrace DD_ 
 ### Časopis Duha Moravské zemské knihovny ###
   * Záznamy jsou z [OAI Provideru webu Duhy](http://duha.mzk.cz/oai?verb=Identify) ve formátu oai_dc.
   * [Několik záznamů z OAI](http://duha.mzk.cz/oai?verb=ListRecords&metadataPrefix=oai_dc)
-  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiDuha.xml)
+  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_oaiDc.xml)
   * Vstup operace _Registrace DD_
-    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_import.xsl)
-    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationDuha.xml)
+    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_oaiDc_to_czidloDd.xsl)
+    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_czidloDd.xml)
   * Vstup operace _Import DI_
-    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_digital_instance.xsl)
-    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportDuha.xml)
+    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_oaiDc_to_czidloDi.xsl)
+    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_czidloDi.xml)
 
 ### Staré mapy MZK ###
   * Záznamy jsou z [OAI Provideru MZK](http://oai.mzk.cz/MoZaKi/?verb=Identify) ve formátu marc21 (resp. marcxml).
