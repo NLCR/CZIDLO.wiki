@@ -42,26 +42,31 @@ Konfigurace pro průběh OAI Adapteru se skládá z:
 XSL transformace se používají k výrobě vstupů pro operace _registrace DD_ a _import DI_ z původních xml dokumentů získaných z OAI repozitáře. Jsou tedy vždy potřeba právě dvě transformace.
 ## Příklady ##
 ### Časopis Duha Moravské zemské knihovny ###
-  * [Původní záznamy poskytnuté OAI Providerem webu Duha ve formátu oai\_dc](http://duha.mzk.cz/oai?verb=ListRecords&metadataPrefix=oai_dc)
-  * [Jeden záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiDuha.xml)
+  * Záznamy jsou z [OAI Provideru webu Duhy](http://duha.mzk.cz/oai?verb=Identify) ve formátu oai_dc.
+  * [Několik záznamů z OAI](http://duha.mzk.cz/oai?verb=ListRecords&metadataPrefix=oai_dc)
+  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiDuha.xml)
   * Vstup operace _Registrace DD_
     1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_import.xsl)
     1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationDuha.xml)
   * Vstup operace _Import DI_
     1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_duha_digital_instance.xsl)
     1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportDuha.xml)
+
 ### Staré mapy MZK ###
-  * [Původní záznamy starých map ve formátu marc21 (resp. marcxml)](http://oai.mzk.cz/MoZaKi/?verb=ListRecords&metadataPrefix=marc21&set=collection:oldMaps)
-  * [Jeden záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiOldMaps.xml)
+  * Záznamy jsou z [OAI Provideru MZK](http://oai.mzk.cz/MoZaKi/?verb=Identify) ve formátu marc21 (resp. marcxml).
+  * [Několik záznamů z OAI](http://oai.mzk.cz/MoZaKi/?verb=ListRecords&metadataPrefix=marc21&set=collection:oldMaps)
+  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiOldMaps.xml)
   * Vstup operace _Registrace DD_
     1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/marc21_stmpa_import.xsl)
     1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationOldMaps.xml)
   * Vstup operace _Import DI_
     1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/marc21_stmpa_digital_instance.xsl)
     1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportOldMaps.xml)
+
 ### Periodika z Krameria MZK ###
-  * [Záznamy z OAI Provideru Krameria ve formátu oai\_dc](http://kramerius.mzk.cz/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc&set=periodical)
-  * [Jeden záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiKramerius.xml)
+  * Záznamy jsou z [OAI Provideru Krameria MZK](http://kramerius.mzk.cz/oaiprovider/?verb=Identify) ve formátu oai_dc.
+  * [Několik záznamů z OAI](http://kramerius.mzk.cz/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc&set=periodical)
+  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiKramerius.xml)
   * Vstup operace _Registrace DD_
     1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_kramerius_periodical_import.xsl)
     1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationKramerius.xml)
