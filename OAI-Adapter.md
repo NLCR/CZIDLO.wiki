@@ -30,7 +30,7 @@ OAI Adapter prochází všechny záznamy a aktualizuje jen ty, které se změnil
 
 ## Digram průběhu pro jeden záznam ##
 _Diagram obsahuje starší terminologii - **import (digitálního dokumentu)** zde znamená **registraci digitálního dokumentu**_.
-![https://dl.dropboxusercontent.com/u/7787647/resolver-wiki-images/oaiAdapter_single_record.jpg](https://dl.dropboxusercontent.com/u/7787647/resolver-wiki-images/oaiAdapter_single_record.jpg)
+![Digram běhu OAI Adapteru pro jeden záznam](https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/oaiAdapter_single_record.jpg)
 
 # Konfigurace #
 Konfigurace pro průběh OAI Adapteru se skládá z:
