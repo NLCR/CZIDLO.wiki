@@ -40,13 +40,13 @@ Pro každého registrátora existuje set, jehož název (setSpec) má formu **re
 Jiné sety definovány nejsou.
 
 ### Příklad ###
-http://resolver.nkp.cz/OaiPmhProvider/provider?verb=GetRecord&metadataPrefix=oai_dc&identifier=urn:nbn:cz:aba001-0005du
+http://resolver.nkp.cz/oaiPmhProvider/provider?verb=GetRecord&metadataPrefix=oai_dc&identifier=urn:nbn:cz:aba001-0005du
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
     <responseDate>2012-06-27T17:58:13Z</responseDate>
-    <request verb="GetRecord">http://resolver.nkp.cz/OaiPmhProvider/provider</request>
+    <request verb="GetRecord">http://resolver.nkp.cz/oaiPmhProvider/provider</request>
     <GetRecord>
         <record>
             <header>
