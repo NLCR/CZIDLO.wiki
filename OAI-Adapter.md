@@ -46,22 +46,22 @@ XSL transformace se používají k výrobě vstupů pro operace _registrace DD_ 
   * [Několik záznamů z OAI](http://duha.mzk.cz/oai?verb=ListRecords&metadataPrefix=oai_dc)
   * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_oaiDc.xml)
   * Vstup operace _Registrace DD_
-    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_oaiDc_to_czidloDd.xsl)
-    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_czidloDd.xml)
+    * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_oaiDc_to_czidloDd.xsl)
+    * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_czidloDd.xml)
   * Vstup operace _Import DI_
-    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_oaiDc_to_czidloDi.xsl)
-    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_czidloDi.xml)
+    * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_oaiDc_to_czidloDi.xsl)
+    * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/duha/analytical_czidloDi.xml)
 
 ### Staré mapy MZK ###
   * Záznamy jsou z [OAI Provideru MZK](http://oai.mzk.cz/MoZaKi/?verb=Identify) ve formátu marc21 (resp. marcxml).
   * [Několik záznamů z OAI](http://oai.mzk.cz/MoZaKi/?verb=ListRecords&metadataPrefix=marc21&set=collection:oldMaps)
-  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiOldMaps.xml)
+  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/oldMaps/map_marc21.xml)
   * Vstup operace _Registrace DD_
-    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/marc21_stmpa_import.xsl)
-    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationOldMaps.xml)
+    * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/oldMaps/map_marc21_to_czidloDd.xsl)
+    * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/oldMaps/map_czidloDd.xml)
   * Vstup operace _Import DI_
-    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/marc21_stmpa_digital_instance.xsl)
-    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportOldMaps.xml)
+    * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/oldMaps/map_marc21_to_czidloDi.xsl)
+    * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/oldMaps/map_czidloDi.xml)
 
 ### Periodika z Krameria MZK ###
   * Záznamy jsou z [OAI Provideru Krameria MZK](http://kramerius.mzk.cz/oaiprovider/?verb=Identify) ve formátu oai_dc.
