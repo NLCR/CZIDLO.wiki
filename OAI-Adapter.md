@@ -74,6 +74,16 @@ XSL transformace se používají k výrobě vstupů pro operace _registrace DD_ 
     * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/periodical/periodical_oaiDc_to_czidloDi.xsl)
     * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/periodical/periodical_czidloDi.xml)
 
+### Monografie z Krameria  ###
+  * Záznamy jsou z OAI Provideru neveřejného testovacího Krameria ve formátu oai_dc.
+  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/monograph/monograph1_oaiDc.xml)
+  * Vstup operace _Registrace DD_
+    * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/monograph/monograph_oaiDc_to_czidloDd.xsl)
+    * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/monograph/monograph1_czidloDd.xml)
+  * Vstup operace _Import DI_
+    * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/monograph/monograph_oaiDc_to_czidloDi.xsl)
+    * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/monograph/monograph1_czidloDi.xml)
+
 # Spuštění #
 OAI Adapter je možné spouštět dvěma způsoby:
 
