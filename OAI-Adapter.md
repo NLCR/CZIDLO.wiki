@@ -66,13 +66,13 @@ XSL transformace se používají k výrobě vstupů pro operace _registrace DD_ 
 ### Periodika z Krameria MZK ###
   * Záznamy jsou z [OAI Provideru Krameria MZK](http://kramerius.mzk.cz/oaiprovider/?verb=Identify) ve formátu oai_dc.
   * [Několik záznamů z OAI](http://kramerius.mzk.cz/oaiprovider/?verb=ListRecords&metadataPrefix=oai_dc&set=periodical)
-  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/oaiKramerius.xml)
+  * [Jeden záznam z OAI](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/periodical/periodical_oaiDc.xml)
   * Vstup operace _Registrace DD_
-    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_kramerius_periodical_import.xsl)
-    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/ddRegistrationKramerius.xml)
+    * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/periodical/periodical_oaiDc_to_czidloDd.xsl)
+    * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/periodical/periodical_czidloDd.xml)
   * Vstup operace _Import DI_
-    1. [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/dc_kramerius_periodical_digital_instance.xsl)
-    1. [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/oaiAdapter/src/main/resources/cz/nkp/urnnbn/oaiadapter/stylesheets/example/diImportKramerius.xml)
+    * [XSL transformace](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/periodical/periodical_oaiDc_to_czidloDi.xsl)
+    * [transformovaný záznam](https://github.com/NLCR/CZIDLO/tree/master/examples/oaiAdapter_xslt/kramerius/periodical/periodical_czidloDi.xml)
 
 # Spuštění #
 OAI Adapter je možné spouštět dvěma způsoby:
