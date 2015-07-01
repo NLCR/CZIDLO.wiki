@@ -31,8 +31,8 @@ OAI Adapter prochází všechny záznamy a aktualizuje jen ty, které se změnil
 
 # Konfigurace #
 Konfigurace pro průběh OAI Adapteru se skládá z:
-  * konfigurace OAI: url, metadatový prefix, případně _OAI-PMH set_
-  * údaje pro CZIDLO API: url, login, heslo, kód registrátora
+  * konfigurace OAI: base url, metadatový prefix, případně _OAI-PMH set_
+  * údaje pro CZIDLO API: API url, login, heslo, kód registrátora, mód registrace
   * určení XSL transformací
     1. záznam z OAI -> vstup pro registraci DD
     1. záznam z OAI -> vstup pro import DI
