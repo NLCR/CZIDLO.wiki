@@ -27,7 +27,6 @@ OAI Adapter tedy primárně zajišťuje aktuálnost DI. To je potřeba napříkl
 OAI Adapter prochází všechny záznamy a aktualizuje jen ty, které se změnily.
 
 ## Digram průběhu pro jeden záznam ##
-_Diagram obsahuje starší terminologii - **import (digitálního dokumentu)** zde znamená **registraci digitálního dokumentu**_.
 ![Digram běhu OAI Adapteru pro jeden záznam](https://github.com/NLCR/CZIDLO/blob/master/wiki-imgs/oaiAdapter_single_record.jpg)
 
 # Konfigurace #
