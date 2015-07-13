@@ -28,3 +28,18 @@ Veškeré moduly jsou napsány v jazyce Java 6. Webové aplikace, distribuované
 # Build ze zdrojových kódů #
 K vybudování jednotlivých aplikací není potřeba instalovat žádné další knihovny do lokálního repozitáře - všechny závislosti by měly být dostupné z Maven Central Repository.
 Pro vytvoření war archivu některé z webových aplikací stačí tedy stáhnout zdrojové kódy a v kořenovém adresáři vybrané aplikace spustit _maven install_.
+Nicméně dvě potřebné závislosti nejsou dostupné v Maven Central z licenčních důvodů. Je proto nutné stáhnout si jar soubory z webu Oracle a přidat do lokálního Maven repozitáře:
+## jta ##
+Artefakt _javax.transaction:jta:jar:1.0.1B_ je ke stažení na  http://www.oracle.com/technetwork/java/javaee/jta/index.html. Instalace:
+```
+mvn install:install-file -DgroupId=javax.transaction -DartifactId=jta -Dversion=1.0.1B -Dpackaging=jar -Dfile=/path/to/jta-1.0.1B.jar
+```
+## jdbc-stdex ##
+Artefakt _javax.sql:jdbc-stdext:jar:2.0_ je ke stažení na http://www.oracle.com/technetwork/java/javasebusiness/downloads/java-archive-downloads-database-419422.html. Instalace:
+```
+mvn install:install-file -DgroupId=javax.sql -DartifactId=jdbc-stdext -Dversion=2.0 -Dpackaging=jar -Dfile=/path/to/jdbc-stdext-2.0.jar
+```
+
+
+
+
