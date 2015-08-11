@@ -11,7 +11,7 @@ Administrátor spravuje systém jako takový. Administrátorských účtů můž
   * přidávat a odebírat kterémukoliv uživateli práva správy jednotlivých registrátorů
   * vytvářet, mazat a upravovat registrátory. Registrátora není možné odstranit, pokud tento registruje některý digitální dokument. Editovat lze u registrátora název a popis, nikoliv kód registrátora. Ten je přiřazen jednou a natrvalo.
   * vytvářet, mazat a upravovat archivátory. Archivátora není možné odstranit, pokud archivuje některý digitální dokument.
-  * editovat záznamy intelektuálních entit a digitálních dokumentů. Intelektuální entity nemají vlastníka, proto je může editovat jen administrátor. Digitální dokumenty sice vlastní (registruje) některý registrátor, přesto není povoleno, aby je zpětně upravoval.
+  * editovat záznamy intelektuálních entit a digitálních dokumentů. Intelektuální entity nemají vlastníka, proto je může editovat jen administrátor.
   * přidávat, upravovat a odstraňovat digitální knihovny všech registrátorů. Digitální knihovnu není možné odstranit, pokud tato zpřístupňuje alespoň jednu digitální instanci některého digitálního dokumentu.
   * přidávat, upravovat a odstraňovat katalogy všech registrátorů.
 
@@ -25,6 +25,7 @@ Správce registrátora jedná jménem (spravuje) registrátora. Jednoho registr�
   * odstraňovat digitální instance vlastněné registrátorem, ke kterému má uživatel práva.
   * přidávat a odebírat registrar-scope identifikátory k digitálním dokumentům. Uživatel musí mít právo správy registrátora, který registruje digitální dokument a ke kterému se registrar-scope identifikátor váže.
   * měnit hodnoty registrar-scope identnifikátorů. Pravidla přístupu jsou stejná jako v předchozím bodě. Systém kontroluje, zda je registrar-scope identifikátor unikátní (jedinačné trojice registrátor + typ identifikátoru + hodnota identifikátoru) a pokud by změnou hodnoty vznikla kolize, tuto operaci nepovolí.
+  * deaktivovat urn:nbn registrátora, ke kterému má práva.
 
 # Očekávané operace, které nejsou podporovány #
 Některé operace, které by se daly očekávat, nejsou z různých důvodů realizovány. Jde zejména o:
