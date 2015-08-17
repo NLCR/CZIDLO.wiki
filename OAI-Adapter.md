@@ -1,5 +1,5 @@
 # OAI Adapter #
-[Uživatelský manuál ke stažení v pdf](https://github.com/NLCR/CZIDLO/raw/master/documents/OaiAdapter%20-%20u%C5%BEivatelsk%C3%BD%20manu%C3%A1l.pdf)
+[Uživatelský manuál v pdf](https://github.com/NLCR/CZIDLO/raw/master/documents/OaiAdapter%20-%20u%C5%BEivatelsk%C3%BD%20manu%C3%A1l.pdf)
 
 OAI Adapter je nástroj pro ulehčení vkládání a aktualizací digitálních instancí, případně registraci digitálních dokumentů. Je určen pro ty digitální knihovny, které disponují OAI-PMH rozhraním. Skládá se z těchto komponent:
   * __OAI Harvester__ - sklízí záznamy z OAI-PMH rozhraní digitální knihovny
