@@ -1,4 +1,6 @@
 # OAI Adapter #
+[Uživatelský manuál ke stažení v pdf](https://github.com/NLCR/CZIDLO/raw/master/documents/OaiAdapter%20-%20u%C5%BEivatelsk%C3%BD%20manu%C3%A1l.pdf)
+
 OAI Adapter je nástroj pro ulehčení vkládání a aktualizací digitálních instancí, případně registraci digitálních dokumentů. Je určen pro ty digitální knihovny, které disponují OAI-PMH rozhraním. Skládá se z těchto komponent:
   * __OAI Harvester__ - sklízí záznamy z OAI-PMH rozhraní digitální knihovny
   * __Transformer__ - transformuje sklizené záznamy na data pro _CZIDLO API_. Tedy data na vstupu operace _registrace digitálního dokumentu_ a operace _import digitální instance_. Transformace jsou realizovány pomocí technologie XSLT (verze 1.0). Jsou proto potřeba vždy dva XSLT soubory.
@@ -136,4 +138,3 @@ oaiAdapter.digInstImportXsdUrl=http://resolver.nkp.cz/api/v3/digInstImport.xsd
 oaiAdapter.reportFile=/home/martin/tmp/oaiAdapter/report.txt
 
 ```
-
