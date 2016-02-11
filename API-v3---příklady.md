@@ -562,7 +562,7 @@ Všechny registrar-scope identifikátory dokumentu byly odstraněny, jejich prá
 ### Záznam digitálního dokumentu na základě registrar-scope identifikátoru ###
 #### Request ####
 ```
-GET http://resolver.nkp.cz/api/v3/registrars/boa001/digitalDocuments/id/K4_pid/uuid:38bfc69d-1d10-4822-b7a4-c7531bb4aedk
+GET http://resolver.nkp.cz/api/v3/registrars/boa001/digitalDocuments/registrarScopeIdentifier/K4_pid/uuid:38bfc69d-1d10-4822-b7a4-c7531bb4aedk
 ```
 #### Response ####
 ```xml
