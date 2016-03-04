@@ -52,12 +52,12 @@ Oproti V2 došlo k následujícím změnám:
     * v API v2: **`$ - _ . + ! * ' ( ) , : @`**
     * v API v3 všechny rezervované a nerezervované znaky podle RFC 3986:
       * rezervované:
-        * **`! * ' ( ) ; : @ & = + $ , / ? # [ ]`**
+        * **`: / ? # [ ] @ ! $ & ' ( ) * + , ; =`**
         * tyto znaky musí být url-encoded
       * nezervované:
         * číslice
         * písmena anglické abecedy (velké, malé)
-        * následující znaky: **`- _ . ~`**
+        * následující znaky: **`- . _ ~`**
       * celkově nebyl žádný povolený znak zakázán, naopak přibyly tyto nově povolené znaky: **`? [ ] ; & = / #`**
   * import digitální instance
     * vstupní data musí být validní podle http://resolver.nkp.cz/api/v3/digInstImport.xsd
