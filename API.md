@@ -50,15 +50,15 @@ Oproti V2 došlo k následujícím změnám:
     * nově možné vložit urn:nbn předchůdce. Pokud operace proběhne úspěšně, předchůdce (urn:nbn) je deaktivován.
   * rozšířena množina povolených hodnot _registrar-scope identifikátorů_
     * v API v2: **`$ - _ . + ! * ' ( ) , : @`**
-    * v API v3 všechny rezervované a nerezervované znaky podle RFC 3986:
+    * v API v3 všechny rezervované a nerezervované znaky podle RFC 3986 kromě znaku `/`. Jak typ, tak hodnota identifikátoru musí vždy začínat a končit písmenem nebo číslicí.
       * rezervované:
-        * **`: / ? # [ ] @ ! $ & ' ( ) * + , ; =`**
+        * **`: ? # [ ] @ ! $ & ' ( ) * + , ; =`**
         * tyto znaky musí být url-encoded
       * nezervované:
         * číslice
         * písmena anglické abecedy (velké, malé)
         * následující znaky: **`- . _ ~`**
-      * celkově nebyl žádný povolený znak zakázán, naopak přibyly tyto nově povolené znaky: **`? [ ] ; & = / #`**
+      * celkově nebyl žádný povolený znak zakázán, naopak přibyly tyto nově povolené znaky: **`? [ ] ; & = #`**
   * import digitální instance
     * vstupní data musí být validní podle http://resolver.nkp.cz/api/v3/digInstImport.xsd
   * přidána operace deaktivace urn:nbn (bez předchůdců/následníků)
