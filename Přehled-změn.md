@@ -1,4 +1,18 @@
 # Přehled změn #
+## 4.3 ##
+* grafy pro vizualizaci přiřazení a rezolvování URN:NBN
+* nový proces pro kontrolu dostupnosti webových stránek na URL digitálních instancí
+* rozšíření polí pro vyhledávání
+* integrace Google Analytics
+* opravy OAI Adapteru, vytvoření a otestování ukázkových XSD
+* zpřehlednění administrátorských logů
+* testy pro API v3
+* API v4
+ * všechny GET operace vrací buď XML nebo JSON
+ * nová operace pro doplnění prázdných polí záznamů dd a ie
+ * testy pro všechny operace
+ * sjednocení chybových kódů, doplnění nových chybových kódů
+* opravy chyb: [#134](https://github.com/NLCR/CZIDLO/issues/134), [#142](https://github.com/NLCR/CZIDLO/issues/142), [#126](https://github.com/NLCR/CZIDLO/issues/126), [#124](https://github.com/NLCR/CZIDLO/issues/124), [#131](https://github.com/NLCR/CZIDLO/issues/131), [#132](https://github.com/NLCR/CZIDLO/issues/132), [#133](https://github.com/NLCR/CZIDLO/issues/133), [#129](https://github.com/NLCR/CZIDLO/issues/129), [#138](https://github.com/NLCR/CZIDLO/issues/138), [#137](https://github.com/NLCR/CZIDLO/issues/137), [#128](https://github.com/NLCR/CZIDLO/issues/128), [#130](https://github.com/NLCR/CZIDLO/issues/130), [#135](https://github.com/NLCR/CZIDLO/issues/135), [#143](https://github.com/NLCR/CZIDLO/issues/143), [#140](https://github.com/NLCR/CZIDLO/issues/140), [#123](https://github.com/NLCR/CZIDLO/issues/123), [#102](https://github.com/NLCR/CZIDLO/issues/102), [#115](https://github.com/NLCR/CZIDLO/issues/115), [#111](https://github.com/NLCR/CZIDLO/issues/111), [#112](https://github.com/NLCR/CZIDLO/issues/112), [#103](https://github.com/NLCR/CZIDLO/issues/103), [#105](https://github.com/NLCR/CZIDLO/issues/105), [#109](https://github.com/NLCR/CZIDLO/issues/109), [#104](https://github.com/NLCR/CZIDLO/issues/104), [#108](https://github.com/NLCR/CZIDLO/issues/108), [#107](https://github.com/NLCR/CZIDLO/issues/107), [#106](https://github.com/NLCR/CZIDLO/issues/106)
 
 ## 4.2.2 ##
 * opravy chyb
