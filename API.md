@@ -77,6 +77,7 @@ Oproti V3 došlo k následujícím změnám:
     * _http://resolver.nkp.cz/api/v4/digInstImport.xsd_
   * všechny GET operace vrací buď XML nebo JSON. Např.: _https://resolver.nkp.cz/api/v4/registrars/aba001?format=xml_, _https://resolver.nkp.cz/api/v4/registrars/aba001?format=json_. Defaultní formát je xml.
   * změněny názvy některých chybových kódu, případně jejich http stavové kódy.
+  * nová operace pro doplnění prázdných polí dd a ie. Vstupem jsou stejná data, jako při registraci dd. Použita jsou jen doposud prázdná datová pole, ignorovány jsou registrar-scope identifikátory, předchůdci urn:nbn apod.
   * změněny parametry rezolvování. Namísto nepřehledných parametrů **action=[show,redirect,decide,NEUVEDENO]** a **format=[html, xml, NEUVEDENO]** existuje nově jedinný parametry **format=[xml, json, NEUVEDENO]**. Např:
     * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq?format=json_ - Vždy zobrazí záznam ve formátu JSON. Tedy metada digitálního dokumentu, případně chybový kód a zprávu.
     * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq?format=xml_ - Vždy zobrazí záznam ve formátu XML. Tedy metada digitálního dokumentu, případně chybový kód a zprávu.
