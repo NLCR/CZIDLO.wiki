@@ -1,14 +1,15 @@
 
 # Aplikační programové rozhraní #
 
-API systému slouží zejména k dvěma základním účelům:
+API systému slouží zejména k těmto dvěma základním účelům:
   1. Vkládání metadatových záznamů a zároveň rezervování urn:nbn identifikátoru pro publikaci popsanou tímto záznamem.
-  1. Zobrazení záznamu digitálního dokumentu nebo přesměrování do konkrétní digitální knihovny na základě hodnotu urn:nbn (_rezolvování_).
+  2. Zobrazení záznamu digitálního dokumentu nebo přesměrování do konkrétní digitální knihovny na základě hodnotu urn:nbn (_rezolvování_).
+
 Dále rozhraní umožňuje:
-  1. Zobrazení záznamů registrátorů, stavu každého urn:nbn, hodnoty registrar-scope identifikátoru vybraného typu.
-  1. Rezervaci balíku URN:NBN, zobrazení celkového počtu rezervovaných URN:NBN.
-  1. Pro konkrétní digitální dokument vkládání/editaci/odstranění registrar-scope identifikátorů.
-  1. Rezolvování na základě trojice
+  2. Zobrazení záznamů registrátorů, stavu každého urn:nbn, hodnoty registrar-scope identifikátoru vybraného typu.
+  2. Rezervaci balíku URN:NBN, zobrazení celkového počtu rezervovaných URN:NBN.
+  3. Pro konkrétní digitální dokument vkládání/editaci/odstranění registrar-scope identifikátorů.
+  4. Rezolvování na základě trojice
     * kódu registrátora,
     * typu registrar-scope identifikátoru,
     * hodnoty registrar-scope identifikátoru.
@@ -35,7 +36,6 @@ Vstupní data musí být validní:
 Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdGxGVUFITE1lVUk5blkyZ2ZIc3RuT1E
 
 ## Verze 3 ##
-Aktuálně preferovaný způsob importu dat představuje API v3.
 Oproti V2 došlo k následujícím změnám:
   * uri prefix **/api/v3/**
   * sjednocen formát výstupů všech operací. Ty jsou nově všechny validovatelné (_http://resolver.nkp.cz/api/v3/response.xsd_)
@@ -65,3 +65,22 @@ Oproti V2 došlo k následujícím změnám:
 
 ### Podrobná specifikace API v3 ###
 Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdFZ3MjBOb2s2UlZtb0ZqbV93WWJ4ZGc
+
+## Verze 4 ##
+Aktuálně preferovaný způsob importu dat představuje API v4.
+Oproti V3 došlo k následujícím změnám:
+  * uri prefix **/api/v4/**
+  * nový jmenný prostor pro xml _http://resolver.nkp.cz/v4/_ 
+  * nová xsd pro validaci xml vstupů/výstupů:
+    * _http://resolver.nkp.cz/api/v4/response.xsd_ 
+    * _http://resolver.nkp.cz/api/v4/digDocRegistration.xsd_
+    * _http://resolver.nkp.cz/api/v4/digInstImport.xsd_
+  * všechny GET operace vrací buď XML nebo JSON. Např.: _https://resolver.nkp.cz/api/v4/registrars/aba001?format=xml_, _https://resolver.nkp.cz/api/v4/registrars/aba001?format=json_. Defaultní formát je xml.
+  * změněny názvy některých chybových kódu, případně jejich http stavové kódy.
+  * změněny parametry rezolvování. Namísto nepřehledných parametrů **action=[show,redirect,decide,NEUVEDENO]** a **format=[html, xml, NEUVEDENO]** existuje nově jedinný parametry **format=[xml, json, NEUVEDENO]**. Např:
+    * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq?format=json_ - Vždy zobrazí záznam ve formátu JSON. Tedy metada digitálního dokumentu, případně chybový kód a zprávu.
+    * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq?format=xml_ - Vždy zobrazí záznam ve formátu XML. Tedy metada digitálního dokumentu, případně chybový kód a zprávu.
+    * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq_ - Vždy někam přesměruje. Buď na URL DI, pokud existuje aktivní DI, nebo do webového rozhraní CZIDLO. A to i v případě, pokud nastala chyba, třeba když urn:nbn nemá korektní podobu. Rezolvování je jediná operace API, která při nepřítomnosti parametru *format* nedoplní defaulntí formát XML.
+
+### Podrobná specifikace API v4 ###
+Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheets/d/1QT1dLjsjZrXzqdv-TqD18UTrCmzpQ24-ilv7-X1RbvY
