@@ -81,7 +81,7 @@ Oproti V3 došlo k následujícím změnám:
   * změněny parametry rezolvování. Namísto nepřehledných parametrů **action=[show,redirect,decide,NEUVEDENO]** a **format=[html, xml, NEUVEDENO]** existuje nově jedinný parametry **format=[xml, json, NEUVEDENO]**. Např:
     * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq?format=json_ - Vždy zobrazí záznam ve formátu JSON. Tedy metada digitálního dokumentu, případně chybový kód a zprávu.
     * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq?format=xml_ - Vždy zobrazí záznam ve formátu XML. Tedy metada digitálního dokumentu, případně chybový kód a zprávu.
-    * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq_ - Vždy někam přesměruje. Buď na URL DI, pokud existuje aktivní DI, nebo do webového rozhraní CZIDLO. A to i v případě, pokud nastala chyba, třeba když urn:nbn nemá korektní podobu. Rezolvování je jediná operace API, která při nepřítomnosti parametru *format* nedoplní defaulntí formát XML.
+    * _https://resolver.nkp.cz/api/v4/resolver/urn:nbn:cz:aba001-0003hq_ - Vždy někam přesměruje. Buď na URL DI, pokud existuje aktivní DI, nebo do webového rozhraní CZIDLO. A to i v případě, pokud nastala chyba, třeba když urn:nbn nemá korektní podobu. Rezolvování je jediná operace API, která při nepřítomnosti parametru *format* nedoplní defaultní formát XML.
 
 ### Podrobná specifikace API v4 ###
 Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheets/d/1QT1dLjsjZrXzqdv-TqD18UTrCmzpQ24-ilv7-X1RbvY
