@@ -9,7 +9,6 @@ Build zahrnující testy trvá výrazně déle. Je určen jen pro výrobu instal
 Více v https://github.com/NLCR/CZIDLO/issues/150
 ```
 mvn clean install package
-
 ```
 
 ## Vhodné přepínače
