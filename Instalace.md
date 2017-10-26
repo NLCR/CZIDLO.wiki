@@ -49,13 +49,13 @@ Definice zdroje _databázové připojení_ pak vypadá nějak takto:
 ```xml
 
 <Resource name="jdbc/postgres"
-type="javax.sql.DataSource"
-driverClassName="org.postgresql.Driver"
-url="jdbc:postgresql://localhost:5432/resolver"
-auth="Container"
-username="testuser"
-password="testpass"
-maxActive="100" maxIdle="30" maxWait="200"
+          type="javax.sql.DataSource"
+          driverClassName="org.postgresql.Driver"
+          url="jdbc:postgresql://localhost:5432/czidlo_core"
+          auth="Container"
+          username="resolver"
+          password="resolver"
+          maxActive="100" maxIdle="30" maxWait="200"
 />
 ```
 
