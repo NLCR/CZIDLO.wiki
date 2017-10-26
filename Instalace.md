@@ -1,5 +1,3 @@
-
-
 # Předpoklady #
 Systém potřebuje ke svému provozu middleware, jehož instalace není předmětem této dokumentace. Jedná se o:
 
@@ -70,70 +68,291 @@ Každou z aplikací je možné (nutné) do určité míry konfigurovat. Konfigur
 Konfiguraci lze nalézt v souboru $TOMCAT\_HOME/webapps/api/WEB-INF/classes/api.properties.
 
 ```bash
+#################################
+#-------------------------------#
+#- CONFIGURATION OF MODULE API -#
+#-------------------------------#
+#################################
+
+
+#################################################
+# global configuration used by multiple modules #
+#################################################
 #if this is set to true the application will not allow imports and other data updates
-resolver.readOnly=false
-    
-#if running in development mode. default value is false
-resolver.develMode=false
+
+#@mandatory
+czidlo.readOnly=false
+
+#whether running in development mode. default value is false
+#@mandatory
+czidlo.develMode=false
 
 #two-letter language code in URN:NBN schema according to ISO 3166, e. g. "cz"
-#ATTENTION: this configuration is not used in current version of API module and language code is firmly set to "cz" in code.
-resolver.languageCode=cz
+#@mandatory
+czidlo.languageCode=cz
 
-#maximal number of prined urn:nbn records for operation GET v2/registrars/{REGISTRAR_CODE}/urnNbnReservations
-#if number of records is higher than this only the number itself is printed 
-api.getReseravations.maxReservedToPrint=100
-  
-#default number of records returned by operation POST /v2/registrars/{REGISTRAR_CODE}/urnNbnReservations
+#name of the administrator
+#@optional
+czidlo.admin.name=
+
+#email of the administrator
+#@optional
+czidlo.admin.email=urnnbn@nkp.cz
+
+#location of file for logs of all the apps; these logs are available to admin-users through web interface
+#@mandatory 
+czidlo.admin.logFile=/path/accessible/by/all/modules/admin.log
+
+#URL to response.xsd (used for building responses in xml)
+czidlo.api.v3.response-xsd=http://resolver.nkp.cz/api/v3/response.xsd
+czidlo.api.v4.response-xsd=http://resolver.nkp.cz/api/v4/response.xsd
+
+
+###############################
+# configuration of module api #
+###############################
+
+#maximal number of prined urn:nbn records for operation GET /v{api_version}/registrars/{REGISTRAR_CODE}/urnNbnReservations
+#if number of records is higher than this only the number itself is printed
+api.getReseravations.maxReservedToPrint=30
+
+#default number of records returned by operation POST /v{api_version}/registrars/{REGISTRAR_CODE}/urnNbnReservations
 api.reservation.defaultSize=10
 
-#maximal number of records returned by operation POST /v2/registrars/{REGISTRAR_CODE}/urnNbnReservations
+#maximal number of records returned by operation POST /v{api_version}/registrars/{REGISTRAR_CODE}/urnNbnReservations
 api.reservation.maxSize=100
+
+#@mandatory 
+#this will be used for redirections to web search if no digital instance is found (or invalid urn:nbn) within resolvation 
+api.webSearchUrlPrefix=https://resolver.nkp.cz/web/?q=
 ```
 
 ### Aplikace web ###
 Konfiguraci lze nalézt v souboru $TOMCAT\_HOME/webapps/web/WEB-INF/classes/web.properties.
 ```bash
-#if this is set to true the application will not allow imports and other data updates
-resolver.readOnly=false
+#################################
+#-------------------------------#
+#- CONFIGURATION OF MODULE WEB -#
+#-------------------------------#
+#################################
 
-#if running in development mode. default value is false
-resolver.develMode=false
+
+#################################################
+# global configuration used by multiple modules #
+#################################################
+
+#if this is set to true the application will not allow imports and other data updates
+#@mandatory
+czidlo.readOnly=false
+
+#whether running in development mode. default value is false
+#@mandatory
+czidlo.develMode=false
+
+#two-letter language code in URN:NBN schema according to ISO 3166, e. g. "cz"
+#@mandatory
+czidlo.languageCode=cz
+
+#name of the administrator
+#@optional
+czidlo.admin.name=
+
+#email of the administrator
+#@optional
+czidlo.admin.email=urnnbn@nkp.cz
+
+#location of file for logs of all the apps; these logs are available to admin-users through web interface
+#@mandatory 
+czidlo.admin.logFile=/path/accessible/by/all/modules/admin.log
+
+
+###############################
+# configuration of module web #
+###############################
+
+#whether links to the aleph catalog should be generated from ccnb
+#@mandatory
+web.aleph.showLinks=true
+
+#aleph base url (for links to the catalog) 
+#@optional (mandatory if web.aleph.showLinks=true)
+web.aleph.url=http://aleph.nkp.cz
+
+#aleph base (for aleph links)
+#@optional (mandatory if web.aleph.showLinks=true)
+web.aleph.base=CNB
+
+#login page (can point to another CZIDLO installation) 
+#@fromVersion 4.0
+web.login.page=spring_security_login
+
+#@optional
+#web.gaTrackingCode=UA-XXXXX-X
+
+##########################################
+# configuration of module processManager #
+##########################################
+
+#directory for storing data (logs, output) of jobs
+#@mandatory
+process.scheduler.jobsDataDir=/path/to/process/dir
+
+#primary database configuration used by processes
+#@mandatory
+czidlo.db.host=localhost
+czidlo.db.port=5432
+czidlo.db.database=czidlo_core
+czidlo.db.login=czidlo
+czidlo.db.password=czidlo
+
+#maximal number of jobs (owned by admin users) running simultaneously
+#@mandatory
+process.scheduler.maxRunning.admin=2
+
+#maximal number of jobs (owned by general users) running simultaneously
+#@mandatory
+process.scheduler.maxRunning.user=1
+
+#url of XSD to validate digital document registration data for OAI-ADAPTER process 
+#@manadatory
+oaiAdapter.digDocRegistrationXsdUrl=http://resolver.nkp.cz/api/v3/digDocRegistration.xsd
+
+#url of XSD to validate digital instance import data
+#@manadatory
+oaiAdapter.digInstImportXsdUrl=http://resolver.nkp.cz/api/v3/digInstImport.xsd
+
+#czidlo api url for OAI-ADAPTER process
+#@manadatory
+oaiAdapter.czidlo_api.baseUrl=resolver.nkp.cz/api
 ```
 
 
-### Aplikace OaiPmhProvider ###
-Konfiguraci lze nalézt v souboru $TOMCAT\_HOME/webapps/OaiPmhProvider/WEB-INF/classes/provider.properties.
+### Aplikace oaiPmhProvider ###
+Konfiguraci lze nalézt v souboru $TOMCAT\_HOME/webapps/oaiPmhProvider/WEB-INF/classes/oaiPmhProvider.properties.
 ```bash
+##################################################
+#------------------------------------------------#
+#- CONFIGURATION OF MODULE OAI OAI-PMH-PROVIDER -#
+#------------------------------------------------#
+##################################################
+
+
+#################################################
+# global configuration used by multiple modules #
+#################################################
+
+#if this is set to true the application will not allow imports and other data updates
+#@mandatory
+czidlo.readOnly=false
+
+#whether running in development mode. default value is false
+#@mandatory
+czidlo.develMode=false
+
 #two-letter language code in URN:NBN schema according to ISO 3166, e. g. "cz"
-resolver.languageCode=cz
+#@mandatory
+czidlo.languageCode=cz
+
+#name of the administrator
+#@optional
+czidlo.admin.name=
+
+#email of the administrator
+#@optional
+czidlo.admin.email=urnnbn@nkp.cz
+
+#location of file for logs of all the apps; these logs are available to admin-users through web interface
+#@mandatory 
+czidlo.admin.logFile=/path/accessible/by/all/modules/admin.log
+
+#URL to response.xml that can be used to validate API and OAI-PMH provider responses
+czidlo.api.v3.response-xsd=http://resolver.nkp.cz/api/v3/response.xsd
+czidlo.api.v4.response-xsd=http://resolver.nkp.cz/api/v4/response.xsd
+
+
+########################################
+# configuration of module oai provider #
+########################################
 
 #name of repository  (will be present in response of Identify operation)
-provider.repositoryName=URN:NBN Resolver for language code 'cz'
+provider.repositoryName=URN:NBN Resolver for Czech republic (language code \"cz\")
 
 #oai provider base url (will be present in response of Identify operation)
-provider.baseUrl=http://resolver.nkp.cz/OaiPmhProvider/provider
+provider.baseUrl=http://resolver.nkp.cz/oaiPmhProvider/provider
 
 #url of web interface of oai provider (will be present in response of Identify operation)
-provider.webUrl=http://resolver.nkp.cz/OaiPmhProvider/web
+provider.webUrl=http://resolver.nkp.cz/oaiPmhProvider/web
 
 #earliest datestamp (will be present in response of Identify operation)
 provider.earliestDatestamp=2010-10-06T00:00:00Z
-
-#email of administrator (will be present in response of Identify operation)  
-provider.adminEmail=rehan@mzk.cz
 
 #maximal number of records returned by operation ListIdentifiers
 #if result is bigger, resumption token is returned
 provider.ListIdentifiers.maxSize=100
 
-#maximal number of records returned by operation ListRecords  
+#maximal number of records returned by operation ListRecords
 #if result is bigger, resumption token is returned
-provider.ListRecords.maxSize=50
+provider.ListRecords.maxSize=20
 
-#number of minutes after which the ListIdentifier or ListRecord request is dropped
+#number of minutes after which the ListIdentifier or ListRecord request is dropped 
 #if not refreshed by following request with resumptionToken
-provider.ListRequests.minutesValid=5
+provider.ListRequests.minutesValid=3
+```
+
+### Aplikace processDataServer ###
+Konfiguraci lze nalézt v souboru $TOMCAT\_HOME/webapps/processDataServer/WEB-INF/classes/processDataServer.properties.
+```bash
+#################################################
+#-----------------------------------------------#
+#- CONFIGURATION OF MODULE PROCESS-DATA-SERVER -#
+#-----------------------------------------------#
+#################################################
+
+
+#################################################
+# global configuration used by multiple modules #
+#################################################
+
+#location of file for logs of all the apps; these logs are available to admin-users through web interface
+#@mandatory 
+czidlo.admin.logFile=/path/accessible/by/all/modules/admin.log
+
+
+###############################################
+# configuration of module process-data-server #
+###############################################
+
+#directory for storing data (logs, output) of jobs
+#@mandatory
+process.scheduler.jobsDataDir=/path/to/process/dir
+
+#primary database configuration used by processes
+#@mandatory
+czidlo.db.host=localhost
+czidlo.db.port=5432
+czidlo.db.database=czidlo_core
+czidlo.db.login=czidlo
+czidlo.db.password=czidlo
+
+#maximal number of jobs (owned by admin users) running simultaneously
+#@mandatory
+process.scheduler.maxRunning.admin=2
+
+#maximal number of jobs (owned by general users) running simultaneously
+#@mandatory
+process.scheduler.maxRunning.user=1
+
+#url of XSD to validate digital document registration data for OAI-ADAPTER process 
+#@manadatory
+oaiAdapter.digDocRegistrationXsdUrl=http://resolver.nkp.cz/api/v3/digDocRegistration.xsd
+
+#url of XSD to validate digital instance import data
+#@manadatory
+oaiAdapter.digInstImportXsdUrl=http://resolver.nkp.cz/api/v3/digInstImport.xsd
+
+#czidlo api url for OAI-ADAPTER process
+#@manadatory
+oaiAdapter.czidlo_api.baseUrl=resolver.nkp.cz/api
 ```
 
 # Logování #
