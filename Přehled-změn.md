@@ -1,4 +1,24 @@
 # Přehled změn #
+## 4.4 (probíhá) ##
+### webové rozhraní ###
+* abecední řazení registrátorů (podle názvu a/nebo kódu), archivátorů, uživatelů
+### vyhledávání & indexace ###
+* TODO
+### OAI Adapter ###
+* úprava a zpřehlednění výstupu, reportu
+* úprava a pročištění implementace
+* registrace digitálních dokumentů: 
+  * nahrazení nejasného parametru _registrationMode_ novými paramtery _registerDigitalDocumentsWithUrnNbn_ a _registerDigitalDocumentsWithoutUrnNbn_
+* import digitálních instancí: 
+  * nový parametr _mergeDigitalInstances_, který umožní slučovat původní a novou digitální instanci kvůli zachování dat, která často nejsou dostupná z OAI záznamu (format, accessibility)
+  * nové parametry _ignoreDifferenceInAccessibility_ a _ignoreDifferenceInFormat_, které ovlivnují vyhodnocení toho, zda se původní digitální instance liší od digitální vytvořené transforamcí OAI záznamu
+### API ###
+* TODO
+
+### Reverzní rezolvování ###
+* TODO
+
+
 ## 4.3 ##
 * grafy pro vizualizaci přiřazení a rezolvování URN:NBN
 * nový proces pro kontrolu dostupnosti webových stránek na URL digitálních instancí
