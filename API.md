@@ -67,7 +67,6 @@ Oproti V2 došlo k následujícím změnám:
 Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheet/ccc?key=0Ag5aMq4LaXVcdFZ3MjBOb2s2UlZtb0ZqbV93WWJ4ZGc
 
 ## Verze 4 ##
-Aktuálně preferovaný způsob importu dat představuje API v4.
 Oproti V3 došlo k následujícím změnám:
   * uri prefix **/api/v4/**
   * nový jmenný prostor pro xml _http://resolver.nkp.cz/v4/_ 
@@ -85,3 +84,19 @@ Oproti V3 došlo k následujícím změnám:
 
 ### Podrobná specifikace API v4 ###
 Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheets/d/1QT1dLjsjZrXzqdv-TqD18UTrCmzpQ24-ilv7-X1RbvY
+
+## Verze 5 ##
+Aktuálně preferovaný způsob importu dat představuje API v4.
+Oproti V4 došlo k následujícím změnám:
+  * uri prefix **/api/v5/**
+  * nový jmenný prostor pro xml _http://resolver.nkp.cz/v5/_ 
+  * nová xsd pro validaci xml vstupů/výstupů:
+    * _http://resolver.nkp.cz/api/v5/response.xsd_ 
+    * _http://resolver.nkp.cz/api/v5/digDocRegistration.xsd_
+    * _http://resolver.nkp.cz/api/v5/digInstImport.xsd_
+  * přidáno reverzní rezolvovaní, např.:https://resolver.nkp.cz/api/v5/digitalInstances?url=http%3A%2F%2Fwww.digitalniknihovna.cz%2Fmzk%2Fuuid%2Fuuid%3A80c04740-6145-11e4-9ab5-5ef3fc9ae867
+
+
+### Podrobná specifikace API v5 ###
+Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheets/d/1JBWhkdek0AOT-uo3QC7GApkI6yP6GrvMLJkjAbVW1LM
+
