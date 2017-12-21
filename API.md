@@ -95,6 +95,9 @@ Oproti V4 došlo k následujícím změnám:
     * _http://resolver.nkp.cz/api/v5/digDocRegistration.xsd_
     * _http://resolver.nkp.cz/api/v5/digInstImport.xsd_
   * přidáno reverzní rezolvovaní, např.:https://resolver.nkp.cz/api/v5/digitalInstances?url=http%3A%2F%2Fwww.digitalniknihovna.cz%2Fmzk%2Fuuid%2Fuuid%3A80c04740-6145-11e4-9ab5-5ef3fc9ae867
+  * odstraněna chyba _UNKNOWN_URN_NBN_ a nahrazena chybou _UNKNOWN_DIGITAL_DOCUMENT_
+  * drobně upraveny texty některých chybových hlášek
+  * nová operace pro získávání záznamu digitálního dokumentu podle jeho vnitřního id a nová chyba _INVALID_DIGITAL_DOCUMENT_ID_
 
 
 ### Podrobná specifikace API v5 ###
