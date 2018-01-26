@@ -19,6 +19,8 @@
 ### Reverzní rezolvování ###
 * TODO
 
+### Různé ###
+* zpřehlednění konfigurace webových a cli aplikací
 
 ## 4.3 ##
 * grafy pro vizualizaci přiřazení a rezolvování URN:NBN
