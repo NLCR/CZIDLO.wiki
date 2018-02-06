@@ -4,7 +4,8 @@
 * abecední řazení registrátorů (podle názvu a/nebo kódu), archivátorů, uživatelů
 * odstranění počátečních a koncových mezer/tabulátorů např. v názvech registrátorů a ostatních záznamech (všechna dosavadní data aktualizačním sql skriptem a ošetření nových vstupů) - issue [164](https://github.com/NLCR/CZIDLO/issues/164)
 ### vyhledávání & indexace ###
-* TODO
+* vlastní řešení vyhledávání nahrazeno systémem Apache Solr
+* přidán nový proces pro dodatečnou reindexaci dokumentů pro vyhledávání
 ### OAI Adapter ###
 * úprava a zpřehlednění výstupu, reportu
 * úprava a pročištění implementace
@@ -13,14 +14,12 @@
 * import digitálních instancí: 
   * nový parametr _mergeDigitalInstances_, který umožní slučovat původní a novou digitální instanci kvůli zachování dat, která často nejsou dostupná z OAI záznamu (format, accessibility)
   * nové parametry _ignoreDifferenceInAccessibility_ a _ignoreDifferenceInFormat_, které ovlivnují vyhodnocení toho, zda se původní digitální instance liší od digitální vytvořené transforamcí OAI záznamu
-### API ###
-* TODO
-
-### Reverzní rezolvování ###
-* TODO
-
-### Různé ###
+### reverzní rezolvování ###
+* operace API - vyhledávání digitálních instancí podle URL
+* vyhledávání podle URL digitálních instancí nově součástí webového rozhraní
+### různé ###
 * zpřehlednění konfigurace webových a cli aplikací
+* nová verze API v5 (reverzní rezolování, drobné opravy chyb apod.)
 
 ## 4.3 ##
 * grafy pro vizualizaci přiřazení a rezolvování URN:NBN
