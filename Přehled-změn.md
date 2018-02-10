@@ -1,4 +1,6 @@
 # Přehled změn #
+## 4.4.1 (probíhá) ##
+ * oprava chyby při spouštěním OAI Adapteru ze webového rozhraní
 ## 4.4 ##
 ### webové rozhraní ###
 * abecední řazení registrátorů (podle názvu a/nebo kódu), archivátorů, uživatelů
