@@ -1,5 +1,5 @@
 # Přehled změn #
-## 4.4 (probíhá) ##
+## 4.4 ##
 ### webové rozhraní ###
 * abecední řazení registrátorů (podle názvu a/nebo kódu), archivátorů, uživatelů
 * odstranění počátečních a koncových mezer/tabulátorů např. v názvech registrátorů a ostatních záznamech (všechna dosavadní data aktualizačním sql skriptem a ošetření nových vstupů) - issue [164](https://github.com/NLCR/CZIDLO/issues/164)
