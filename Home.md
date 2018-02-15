@@ -21,6 +21,6 @@ Dále spravuje mapování digitálních dokumentů (identifikovaných urn:nbn) n
 ## Vývoj ##
 Vývoj probíhá pod záštitou [Národní knihovny České republiky](http://www.nkp.cz/) a je financován z programu **Koncepce rozvoje Národní knihovny České republiky jako výzkumné organizace na léta 2010-2015** Ministerstva kultury ČR.
 
-Software je licencován pod otevřenou licencí GNU GPL v3. Zdrojové kódy, instalační balíky, dokumentace apod. jsou veřejně dostupné na webu projektu.
+Software je licencován pod otevřenou licencí GNU GPL v3. Zdrojové kódy, instalační balíky, dokumentace apod. jsou veřejně dostupné na [webu projektu](https://github.com/NLCR/CZIDLO/).
 
 Projekt se původně jmenoval URN:NBN Resolver a byl dostupný na http://code.google.com/p/urnnbn-resolver-v2/ a https://code.google.com/p/czidlo/.
