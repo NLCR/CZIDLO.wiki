@@ -1,6 +1,8 @@
 # Přehled změn #
-## 4.5-alpha ##
+## 4.5 ##
  * zvýšení maximální délky hodnoty registrar-scope identifikátoru z 60 na 80 znaků, pro přístup přes zastaralé verze API (v2, v3, v4) zůstává omezení na 60 znaků
+ * aktualizace XSL transformací pro OAI Adapter
+ * drobné opravy
 ## 4.4.1 ##
  * oprava chyby při spouštění OAI Adapteru z webového rozhraní
 ## 4.4 ##
