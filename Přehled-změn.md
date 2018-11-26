@@ -1,8 +1,9 @@
 # Přehled změn #
-## příští verze ##
+## nadcházející verze ##
  * zpřehlednění správy procesů
  * přidána možnost manipulovat s registrar-scope identifikátory přes webové rozhraní
  * aktualizace Spring Security (3.1.0 -> 4.2.9)
+ * doplněna možnost změny hesla, buď přihlášeným uživatelem, nebo administrátorem
 
 ## 4.5 ##
  * zvýšení maximální délky hodnoty registrar-scope identifikátoru z 60 na 80 znaků, pro přístup přes zastaralé verze API (v2, v3, v4) zůstává omezení na 60 znaků
