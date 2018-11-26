@@ -3,6 +3,7 @@
  * zpřehlednění správy procesů
  * přidána možnost manipulovat s registrar-scope identifikátory přes webové rozhraní
  * aktualizace Spring Security (3.1.0 -> 4.2.9)
+ * upraveno UI pro přihlašování, odhlašovaní, přepínání jazyků
  * doplněna možnost změny hesla, buď přihlášeným uživatelem, nebo administrátorem
 
 ## 4.5 ##
