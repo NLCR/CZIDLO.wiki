@@ -1,5 +1,5 @@
 # Přehled změn #
-## nadcházející verze ##
+## 4.6 ##
  * zpřehlednění správy procesů
  * zpřehlednění dialogů pro plánování procesů
  * pro proces Export URN:NBN je nově možné filtovat podle data deaktivace URN:nBN
