@@ -47,7 +47,7 @@ mvn install:install-file \
 # GWT Super DevMode 
 See https://github.com/steinsag/gwt-maven-example.
 
-In directory ./web run:
+V adresáři ./web spusťte:
 ```
 mvn clean install
 mvn tomcat7:run-war-only &
