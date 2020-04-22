@@ -1,4 +1,9 @@
 # Build ze zdrojových kódů
+
+# Požadavky
+* Java 8
+* Maven 3.5 a vyšší
+
 ### Bez testů
 Tento způsob buildu je preferován, pokud nejde o build za účelem nahrání 
 ```
