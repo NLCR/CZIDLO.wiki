@@ -1,4 +1,10 @@
 # Přehled změn #
+## 4.7 (ve vývoji) ##
+ * upgrade knihoven apod
+   * GWT (2.7.0 -> 2.8.2)
+   * Spring Security (4.2.9 -> 5.2.1)
+ * přechod na Javu 8, Maven 3.5+
+
 ## 4.6 ##
  * zpřehlednění správy procesů
  * zpřehlednění dialogů pro plánování procesů
