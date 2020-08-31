@@ -4,16 +4,17 @@
    * GWT (2.7.0 -> 2.8.2)
    * Spring Security (4.2.9 -> 5.2.1)
  * přechod na Javu 8, Maven 3.5+
- * rezolvování URN:NBN některých vybraných zemí
-   * Neměcko, např. `urn:nbn:de:101:1-200910131091`
-   * Itálie, např. `urn:nbn:it:unimi-6456`
-   * Finsko, např. `urn:nbn:fi-fe20042357`
-   * Švédsko, např. `urn:nbn:se:su:diva-1278`
-   * Norsko, např. `URN:NBN:no-nb_digibok_2010090303019`
-   * Maďarsko, např. `urn:nbn:hu-107035`
-   * Nizozemsko, např. `URN:NBN:NL:UI:10-1-115852`
-   * Slovinsko, např. `URN:NBN:SI:FSD:MAG-1DC22KA`
-
+ * API v6
+   * rezolvování URN:NBN kromě kódu CZ i pro vybrané další země
+      * Neměcko, např. `urn:nbn:de:101:1-200910131091`
+      * Itálie, např. `urn:nbn:it:unimi-6456`
+      * Finsko, např. `urn:nbn:fi-fe20042357`
+      * Švédsko, např. `urn:nbn:se:su:diva-1278`
+      * Norsko, např. `URN:NBN:no-nb_digibok_2010090303019`
+      * Maďarsko, např. `urn:nbn:hu-107035`
+      * Nizozemsko, např. `URN:NBN:NL:UI:10-1-115852`
+      * Slovinsko, např. `URN:NBN:SI:FSD:MAG-1DC22KA`
+   * rezolvování podle ISBN   
 
 ## 4.6 ##
  * zpřehlednění správy procesů
