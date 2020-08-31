@@ -99,7 +99,8 @@ Oproti V4 došlo k následujícím změnám:
   * drobně upraveny texty některých chybových hlášek
   * nová operace pro získávání záznamu digitálního dokumentu podle jeho vnitřního id a nová chyba _INVALID_DIGITAL_DOCUMENT_ID_
 
-
 ### Podrobná specifikace API v5 ###
 Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheets/d/1JBWhkdek0AOT-uo3QC7GApkI6yP6GrvMLJkjAbVW1LM
+
+## Verze 6 ##
 
