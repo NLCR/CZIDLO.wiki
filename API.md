@@ -104,3 +104,6 @@ Detailní popis operací a možných chybových stavů je dostupný v následuj�
 
 ## Verze 6 ##
 
+### Podrobná specifikace API v6 ###
+Detailní popis operací a možných chybových stavů je dostupný v následujícím dokumentu na Google Docs: https://docs.google.com/spreadsheets/d/1nh6GAAGCaVK7G-jW9LRjb0SaP1X-SRyR7EYjCk1Z6mY
+
