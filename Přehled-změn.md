@@ -14,7 +14,12 @@
       * Maďarsko, např. `urn:nbn:hu-107035`
       * Nizozemsko, např. `URN:NBN:NL:UI:10-1-115852`
       * Slovinsko, např. `URN:NBN:SI:FSD:MAG-1DC22KA`
-   * rezolvování podle ISBN   
+   * rezolvování podle ISBN
+   * rezolvování podle ISSN
+ * webové rozhraní
+   * zvýšení maximální délky poznámky k deaktivaci digitálního dokumentu na 100 znaků
+   * zvýšení maximální délky formulářových polí souvisejících s procesy
+   
 
 ## 4.6 ##
  * zpřehlednění správy procesů
