@@ -10,8 +10,10 @@ Tento způsob buildu je preferován, pokud nejde o build za účelem nahrání
 mvn clean install package -Dmaven.test.skip=true
 ```
 ### Včetně testů
-Build zahrnující testy trvá výrazně déle. Je určen jen pro výrobu instalačních souborů pro nahrání na https://github.com/NLCR/CZIDLO/releases. K úspěchu je potřeba, aby existovala lokální testovací databáze a také deploynutý modul API.
-Více v https://github.com/NLCR/CZIDLO/issues/150
+Build zahrnující testy trvá výrazně déle. Je určen jen pro výrobu instalačních souborů pro nahrání na https://github.com/NLCR/CZIDLO/releases. 
+
+~~K úspěchu je potřeba, aby existovala lokální testovací databáze a také deploynutý modul API.
+Více v https://github.com/NLCR/CZIDLO/issues/150~~
 ```
 mvn clean install package
 ```
