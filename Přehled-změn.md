@@ -4,7 +4,8 @@
    * GWT (2.7.0 -> 2.8.2)
    * Spring Security (4.2.9 -> 5.2.1)
  * přechod na Javu 8, Maven 3.5+
- * API v6
+ * odebráno APIv2
+ * nové API v6
    * rezolvování URN:NBN kromě kódu CZ i pro vybrané další země
       * Neměcko, např. `urn:nbn:de:101:1-200910131091`
       * Itálie, např. `urn:nbn:it:unimi-6456`
