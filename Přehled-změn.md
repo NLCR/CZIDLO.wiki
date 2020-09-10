@@ -1,5 +1,5 @@
 # Přehled změn #
-## 5.0 (ve vývoji) ##
+## 5.0 ##
  * upgrade knihoven
    * GWT (2.7.0 -> 2.8.2)
    * Spring Security (4.2.9 -> 5.2.1)
