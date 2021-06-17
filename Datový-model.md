@@ -16,7 +16,7 @@ Realné vztahy mezi tabulkami v databázi ilustruje následující datový model
 Dále popíšeme sémantiku jednotlivých objektů (kvůli vyhrazenému termínu _Intelektuální entita_ zde budeme databázové entity nazývat objekty) a vztahy mezi nimi.
 
 ### Intelektuální entita ###
-Intelektuální entita (IE) má stejný význam jako v [R1](https://code.google.com/p/urnnbn-resolver-v2/source/detail?r=1). Vyjadřuje
+Intelektuální entita (IE) má stejný význam jako v [R1](https://code.google.com/archive/p/urnnbnresolver/). Vyjadřuje
 manifest jednotky předlohy, která byla digitalizována.
 Intelektuální entitu digitálně reprezentuje jeden nebo více digitálních dokumentů. Více existujících digitálních dokumentů jedné IE znamená, že bylo digitalizováno několik jednotek manifestu téhož díla. Není
 důležité, zda šlo o různé jednotky, zásadní je, že proběhlo více digitalizací.
@@ -48,7 +48,7 @@ patřičném vložení do databáze je pak tomuto atributu přiřazena hodnota
 
 ##### Identifikátory IE #####
 
-V [R1](https://code.google.com/p/urnnbn-resolver-v2/source/detail?r=1) byly identifikátory dány napevno databázovým schématem. Jednalo se o atributy _cCNB_, _ISBN_, _ISSN_ a _jinyID_ tabulky _IntelektualniEntita_. V [R2](https://code.google.com/p/urnnbn-resolver-v2/source/detail?r=2) existuje pro každý identifikátor záznam v tabulce _IeIdentifier_, přičemž na aplikační úrovni je pro každý typ IE definovaná sada identifikátorů,
+V [R1](https://code.google.com/archive/p/urnnbnresolver/) byly identifikátory dány napevno databázovým schématem. Jednalo se o atributy _cCNB_, _ISBN_, _ISSN_ a _jinyID_ tabulky _IntelektualniEntita_. V R2 existuje pro každý identifikátor záznam v tabulce _IeIdentifier_, přičemž na aplikační úrovni je pro každý typ IE definovaná sada identifikátorů,
 které mohou být pro tento typ definovány. Sadu identifikátorů pro jednotlivé
 typy dokumentů je možné rozšířit bez změny databáze.
 
@@ -73,7 +73,7 @@ Pro každý typ IE zde popíšeme, pro jakou třídu intlektuálních děl je ur
 nabývat a které z nich jsou pro něj povinné.
 
   * **Monografie** má v atributu _entityType_ hodnotu **MONOGRAPH**. Je určena pro monografické jednosvazkové publikace. Pokud by monografie byla složena z více svazků, je nutné považovat každý svazek za IE typu _Svazek monografie_. Povolenými identifikátory jsou povinný **TITLE**, dále **SUB\_TITLE**, **ISBN**, **CCNB** a **OTHER**.
-  * **Svazek monografie** má v atributu _entityType_ hodnotu **MONOGRAPH\_VOLUME**. Je určen pro jednotlivé svazky vícesvazkových monografií. Například svazky Encyclopædia Britannica, jejíž poslední vydání jich čítá 32. Kdybychom toto dílo digitalizovali a registrovali v [R2](https://code.google.com/p/urnnbn-resolver-v2/source/detail?r=2), vznikne 32 IE (a minimálně 32 DD a tudíž 32 různých URN:NBN). Povolenými identifikátory jsou **TITLE** (povinný - identifikuje celou monografii), **VOLUME\_TITLE** (povinný - identifikuje konkrétní svazek), **ISBN**, **CCNB** a **OTHER**.
+  * **Svazek monografie** má v atributu _entityType_ hodnotu **MONOGRAPH\_VOLUME**. Je určen pro jednotlivé svazky vícesvazkových monografií. Například svazky Encyclopædia Britannica, jejíž poslední vydání jich čítá 32. Kdybychom toto dílo digitalizovali a registrovali v R2, vznikne 32 IE (a minimálně 32 DD a tudíž 32 různých URN:NBN). Povolenými identifikátory jsou **TITLE** (povinný - identifikuje celou monografii), **VOLUME\_TITLE** (povinný - identifikuje konkrétní svazek), **ISBN**, **CCNB** a **OTHER**.
   * **Periodikum** má v atributu _entityType_ hodnotu **PERIODICAL**. Je určeno pro celá periodika (noviny, časopis, ... ). Povolenými identifikátory jsou **TITLE** (povinný), **SUB\_TITLE**, **ISSN**, **CCNB** a **OTHER**.
   * **Ročník/svazek periodika** má v atributu _entityType_ hodnotu **PERIODICAL\_VOLUME**. Je určen pro celý ročník, případně svazek periodika. Povolenými identifikátory jsou **TITLE** (povinný - identifikuje periodikum), **VOLUME\_TITLE** (povinný - identifikuje ročník/svazek), **ISSN**, **CCNB** a **OTHER**.
   * **Číslo periodika** má v atributu _entityType_ hodnotu **PERIODICAL\_ISSUE**. Je určeno pro číslo (výtisk) periodika. Např. _ranní pražské vydání Lidových noviny ze dne 1. 1. 1900_. Povolenými identifikátory jsou **TITLE** (povinný - identifikuje periodikum), **VOLUME\_TITLE** (povinný - identifikuje ročník/svazek), **ISSUE\_TITLE** (povinný - identifikuje číslo), **ISSN**, **CCNB** a **OTHER**.
@@ -82,7 +82,7 @@ nabývat a které z nich jsou pro něj povinné.
   * **Jiný typ** má v atributu _entityType_ hodnotu **OTHER**. Je určeno všechno ostatní díla, pro která není možné použít jiný typ. Typ díla by měl být dále upřesněn v atributu **documentType**. Povolenými identifikátory jsou povinný **TITLE**, nepovinné **SUB\_TITLE**, **ISBN**, **CCNB** a **OTHER**.
 
 ### Digitální dokument ###
-Digitální dokument (DD) **digitálně reprezentuje** intelektuální entitu. Vztah _digitálně reprezentuje_ znamená, že digitální dokument vznikl digitalizací IE, resp. některého jejího výtisku, protože IE se vztahuje k manifestu. DD odpovídá _Digitální reprezentaci_ v [R1](https://code.google.com/p/urnnbn-resolver-v2/source/detail?r=1). Záznam DD obsahuje tabulka DigitalDocument.
+Digitální dokument (DD) **digitálně reprezentuje** intelektuální entitu. Vztah _digitálně reprezentuje_ znamená, že digitální dokument vznikl digitalizací IE, resp. některého jejího výtisku, protože IE se vztahuje k manifestu. DD odpovídá _Digitální reprezentaci_ v [R1](https://code.google.com/archive/p/urnnbnresolver/). Záznam DD obsahuje tabulka DigitalDocument.
 
 Každý digitální dokument má přiřazeno právě jedno _URN:NBN_. Je registrován právě jedním _Registrátorem_ a archivován jedním _Archivátorem_. Může mít několik tzv. _registar-scope identifikátorů_, podle kterých jej lze také rezolvovat.
 
