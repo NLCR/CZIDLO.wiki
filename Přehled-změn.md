@@ -146,7 +146,7 @@ Podrobnější popis najdete na https://github.com/NLCR/CZIDLO/wiki/Zm%C4%9Bny-v
     * [issue 62](https://github.com/NLCR/CZIDLO/issues/52)
 
 ## 2.4 ##
-  * API v3 (API v2 stále dostupné), více [zde](http://code.google.com/p/urnnbn-resolver-v2/wiki/API#verze_3)
+  * API v3 (API v2 stále dostupné), více [zde](https://github.com/NLCR/CZIDLO/wiki/API#verze-3)
   * opravy chyb
 
 ## 2.3 ##
